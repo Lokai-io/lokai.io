@@ -36,7 +36,7 @@
       <div class="hero-text">
         <p class="eyebrow"><span></span> Sovereign intelligence is a birthright.</p>
         <h1 id="hero-title">Your intelligence.<br />Your hardware.<br /><span>Your rules.</span></h1>
-        <p class="lead">Not another chatbot. A system that puts AI to work on your devices, with your files, tools and goals.</p>
+        <p class="lead">Your own intelligence fabric. Models, tools, knowledge and memory, working together across the devices you own.</p>
         <p class="hero-detail">Let it build, research and keep working. See what it does. Make it your own.</p>
         <div class="actions">
           <a class="button primary" href="#download">Get the engine <span aria-hidden="true">&#8599;</span></a>
@@ -80,6 +80,11 @@
         <p class="perf-count" role="status" hidden></p>
         <div class="measurement-notes"><p>Phase speeds, not whole-request speed. Input length, precision and workload are shown because they change the result. Open a row&rsquo;s details for its conditions.</p><a href="performance.json" download="Lokai-performance.json">Download measurements <span aria-hidden="true">&#8600;</span></a></div>
         <details class="technical-note"><summary>How we measured these results</summary><p>Read rates cover native prompt processing. Write rates cover timed decode steps, including internal output when the model uses it. Setup, tools and review add wall time. Work-session rows aggregate the model calls in that session; they aren&rsquo;t one giant prompt. Native tests are marked separately from tool work and phone readouts. These are recorded results, not promises for a different model or device. <a href="benchmarks.md">Read the measurement notes</a>.</p></details>
+        <div class="context-proof" id="context">
+          <div class="section-head"><p class="eyebrow">Working context / not just tiny prompts</p><h3>More than 256,000 input tokens.</h3><p>We have run Bonsai 27B beyond 256k input on the same 24 GB RTX 3090. These are measured native-model runs, without MTP. See how the actual input size changes both speeds.</p></div>
+          <div class="build-grid"><article><h3>4,076 tokens</h3><p>Read <strong>1,596 tokens/s</strong><br />Write <strong>109 steps/s</strong></p></article><article><h3>57,841 tokens</h3><p>Read <strong>1,426 tokens/s</strong><br />Write <strong>83 steps/s</strong></p></article><article><h3>260,523 tokens</h3><p>Read <strong>852 tokens/s</strong><br />Write <strong>46 steps/s</strong></p></article></div>
+          <p class="small">Lokai manages working context and can reuse retained state rather than treating every turn as a new conversation. Available context depends on the model and runtime route; these measurements do not give every app or device the same capacity. The largest first answer missed an item that was recovered in follow-up. <a href="benchmarks.md">See the workload and conditions</a>.</p>
+        </div>
       </div>
     </section>
 
@@ -89,7 +94,7 @@
 
     <section id="knowledge" class="section architecture" aria-labelledby="knowledge-title"><div class="wrap">
       <div class="section-head"><p class="eyebrow">Your knowledge. Your continuity.</p><h2 id="knowledge-title">Start with a library.<br /><span>Build a memory of the work.</span></h2><p>Local intelligence needs more than model weights. Lokai brings searchable knowledge, your projects and useful experience into the same working system.</p></div>
-      <div class="build-grid"><article><h3>Knowledge, already on the device.</h3><p>The prepared workspace bundle contains <strong>39,493 public knowledge records</strong>: reading passages, facts, domain guidance and product knowledge. Prebuilt search indexes admit 38,732 records. Search locally and check the sources without asking the web.</p></article><article><h3>Add what matters to you.</h3><p>Index a project, add your notes or extend the library with appropriately licensed material. ASR can bring relevant evidence into a model&rsquo;s working context. Your own documents do not have to become somebody else&rsquo;s data.</p></article><article><h3>Make the next task easier.</h3><p>Keep conversations and project progress. Reuse a workflow. Record useful outcomes and corrections. Selected examples can become training material for compatible adapters; saving history alone does not retrain a model.</p></article></div>
+      <div class="build-grid"><article><h3>Knowledge, already on the device.</h3><p>The prepared workspace bundle contains <strong>39,493 public knowledge records</strong>: reading passages, facts, domain guidance and product knowledge. Prebuilt search indexes admit 38,732 records. Search locally and check the sources without asking the web.</p></article><article><h3>Add what matters to you.</h3><p>Index a project, add your notes or extend the library with your documents and reference collections. ASR can bring relevant evidence into a model&rsquo;s working context. Your own documents do not have to become somebody else&rsquo;s data.</p></article><article><h3>Make the next task easier.</h3><p>Keep conversations and project progress. Reuse a workflow. Record useful outcomes and corrections. Selected examples can become training material for compatible adapters; saving history alone does not retrain a model.</p></article></div>
       <p class="architecture-foot">The workspace includes the knowledge library; the engine-only source download does not. Temporary conversations have separate retention rules. Community sharing is your choice, not a condition of local learning.</p>
     </div></section>
 
