@@ -10,7 +10,7 @@ and what happened instead. For timings, separate prompt processing from
 generation, and say whether this was a first run or a follow-up. Replace
 private data with a small example you can share.
 
-The [freeware license](../../LICENSE) permits private experimentation under
+The [freeware license](WORKSPACE_LICENSE.txt) permits private experimentation under
 its terms. We welcome feedback. We are not accepting code or documentation
 for incorporation without separate contribution terms. Please keep patches
 local until those terms are published. The checks below are useful now for

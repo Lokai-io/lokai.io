@@ -1,0 +1,308 @@
+# Lokai Public Stack Freeware License
+
+Version 1.0.
+
+Copyright (c) 2026 Lokai Sovereign LLC. All rights reserved except as
+expressly granted below.
+
+Lokai was created, architected, and authored by Mohammad Teimoortagh Jr. and
+developed through a human-directed, AI-assisted engineering process.
+
+## 1. Parties And Definitions
+
+"Lokai Sovereign," "Lokai," "we," and "us" mean Lokai Sovereign LLC, an
+Oregon limited liability company.
+
+"You" means the individual or legal entity exercising rights under this
+license. If you act for an organization, you represent that you have authority
+to accept these terms for it.
+
+"Public Stack" means the Lokai software, public-safe source files,
+documentation, compiled runtime components, and other materials that we
+distribute and expressly designate as covered by this license. It does not
+include Third-Party Materials or Protected Materials.
+
+"Protected Materials" means nonpublic Lokai source, trade secrets, private
+routing and index data, private traces and packs, authority and signing
+material, release-build material, customer or deployment data, and any other
+material that we do not expressly include in the Public Stack.
+
+"Third-Party Materials" means models, model weights, datasets, packages,
+libraries, media, and other material owned or licensed by someone other than
+Lokai Sovereign LLC.
+
+"Plugin" means a separately identifiable skill, adapter, model pack,
+integration, workflow, or extension that interoperates with the Public Stack
+without containing or redistributing Lokai code or Protected Materials.
+
+## 2. No-Cost Public Stack License
+
+Subject to this license, we grant you a limited, worldwide, nonexclusive,
+nontransferable, nonsublicensable, royalty-free license that continues unless
+terminated as provided in Section 10 to:
+
+1. download and install the Public Stack on hardware you own or control;
+2. run and use the Public Stack for personal, educational, research, creative,
+   charitable, public-benefit, and internal organizational purposes;
+3. use the Public Stack commercially for your own or your organization's work,
+   provided you do not exercise a Commercial Deployment Right listed in
+   Section 5;
+4. make a reasonable number of archival or disaster-recovery copies for your
+   own permitted use;
+5. privately modify public-safe source, configuration, workflows, interfaces,
+   prompts, and local adapters included with or created through the Public
+   Stack for your own permitted use; and
+6. create and use your own local context, workflow state, adapters, Plugins,
+   and outputs.
+
+This is a freeware license, not an open-source license. Source code or
+documentation included in the Public Stack is licensed only as stated here.
+No source code for Protected Materials is licensed or promised.
+
+The Public Stack is intended to provide all released capabilities supported by
+the user's deployment without paid feature tiers or expansion purchases. That
+product commitment does not grant Commercial Deployment Rights, Protected
+Materials, support, service levels, or rights in Third-Party Materials.
+
+## 3. User Materials, Plugins, And Outputs
+
+As between you and Lokai, we do not claim ownership of your original input,
+private context, local workflow state, separately authored Plugins, or outputs
+merely because you used the Public Stack. Your rights remain subject to
+applicable law, the rights of other people, and the terms of any Third-Party
+Materials. We do not promise that an output is unique, noninfringing, or
+eligible for intellectual-property protection.
+
+You may publish or distribute a Plugin under terms you choose if the Plugin:
+
+1. does not contain or redistribute Lokai code, compiled runtime components,
+   Protected Materials, secrets, private data, or Third-Party Materials without
+   permission;
+2. is clearly identified as independent and unofficial unless we approve it in
+   writing;
+3. does not imply certification, security review, trust status, partnership,
+   endorsement, or compatibility that has not been granted; and
+4. does not use Lokai names, marks, sigils, badges, or trade dress except for a
+   truthful statement that the Plugin is designed to interoperate with Lokai.
+
+Separate terms may apply if we host, sign, certify, distribute, or support a
+Plugin or community pack.
+
+## 4. Protected Compiled Engine/Core, Routing, And Trade Secrets
+
+The Public Stack may include compiled or managed runtime components. Delivery
+of a compiled component grants only the right to possess and execute it as part
+of the Public Stack under this license. It does not disclose, license, or waive
+trade-secret protection for its source, design, internal data, or nonpublic
+operation.
+
+Protected Materials include, without limitation:
+
+1. protected engine and runtime source, private release-build systems, and
+   nonpublic implementation details;
+2. nonpublic routing, selection, indexing, topology, admission, scheduling,
+   tensor-stream, model-lane, and private runtime data or implementation;
+3. private model-selection metadata, evaluation data, capability maps,
+   distilled shards, private packs, adapter-routing authority, teacher traces,
+   tensor-touch traces, prompt sets, cache artifacts, and unreleased training
+   or optimization recipes;
+4. private governance, security, storage, operations, partner, and deployment
+   tooling or records;
+5. signing keys, geometry keys, license keys, rotation and revocation material,
+   key packs, environment packs, credentials, recovery material, and security
+   controls; and
+6. customer, partner, operator, or deployment-private information.
+
+Except to the limited extent applicable law does not allow the restriction,
+you may not reverse engineer, decompile, disassemble, derive source from,
+extract, probe for nonpublic internals, circumvent integrity or licensing
+controls, reconstruct private routing intelligence from, or publish Protected
+Materials. You may not use the Public Stack or its artifacts to obtain or help
+another person obtain unauthorized access to Protected Materials.
+
+You must not remove or alter copyright, license, provenance, hash, integrity,
+trust, safety, or origin notices included in an official distribution.
+
+## 5. Commercial Deployment Rights Reserved
+
+This license does not grant any of the following "Commercial Deployment
+Rights":
+
+1. selling, licensing, sublicensing, renting, or paid redistribution of the
+   Public Stack;
+2. redistributing the Public Stack, whether modified or unmodified, as a
+   software distribution, installer, appliance, image, or bundled product;
+3. hosting or operating Lokai for customers as software as a service, a managed
+   service, a bureau service, or a customer-facing platform;
+4. embedding or bundling Lokai in a product or service offered to third parties;
+5. white-label, powered-by, invisible, co-branded, original-equipment-
+   manufacturer, reseller, or similar deployment;
+6. presenting a modified or independently packaged build as official Lokai;
+7. using Lokai marks, sigils, trust badges, certification language, or official
+   status beyond truthful reference; or
+8. accessing Protected Materials, private packs, private deployment authority,
+   custom support, managed operations, or service-level commitments.
+
+Commercial Deployment Rights require a separate written agreement with Lokai
+Sovereign LLC. A commercial agreement may provide one deployment-wide license
+for every released capability useful to that deployment, with schedules for
+scope, services, support, private packs, integrations, hosting, redistribution,
+branding, validation, and service levels.
+
+You may direct another person to our official download location and may provide
+ordinary technical assistance to a permitted user. Those acts alone are not
+redistribution or hosting.
+
+If we publish Public Stack content through a public repository host, that
+host's terms may independently permit users to view the content and use the
+host's built-in forking or copying functions within that service. Those
+platform permissions operate separately from this license and do not grant any
+right to redistribute outside the host's built-in functions, relicense, sell,
+host, embed, bundle, white-label, or present a copy as official Lokai. Running,
+modifying, or otherwise using a hosted copy remains subject to this license
+except to the extent a separate platform permission necessarily controls.
+
+## 6. Third-Party Materials
+
+We do not relicense Third-Party Materials. Their licenses, model cards,
+acceptable-use policies, attribution requirements, redistribution limits,
+gated-access terms, and commercial restrictions continue to apply. If a term
+for Third-Party Materials conflicts with this license, that term controls only
+the affected Third-Party Materials. You are responsible for obtaining and
+maintaining any required rights or access.
+
+A distribution may include a third-party notices or provenance file. That file
+is informational and does not expand our rights in Third-Party Materials.
+
+## 7. Contributions And Feedback
+
+Unless we publish separate contribution terms, we are not accepting source-code
+or documentation contributions into company source truth. Issue reports,
+reproduction evidence, suggestions, and general feedback do not transfer your
+copyright or patent rights. They may be reviewed and used to understand a
+problem or idea, but we will not incorporate contributed code without separate
+terms that address authority, provenance, licensing, and any required patent
+rights.
+
+Community Plugins and packs remain independent unless accepted under written
+terms and marked as official by Lokai Sovereign LLC.
+
+## 8. Responsible And Lawful Use
+
+You are responsible for your deployment, users, data, actions, and reliance on
+outputs. You may not knowingly use the Public Stack to violate applicable law,
+another person's rights, an upstream license, privacy or access controls, due
+process, or human rights, or to obtain unauthorized access to systems, data,
+accounts, credentials, or physical devices.
+
+Medical, mental-health, legal, financial, employment, public-sector,
+law-enforcement, infrastructure, security, robotics, drone, safety-critical,
+and regulated uses may require qualified human review, informed consent,
+additional validation, audit records, access controls, and deployment-specific
+terms. The Public Stack is not a substitute for professional judgment or a
+guarantee of regulatory compliance.
+
+## 9. Updates And Availability
+
+We may issue updates, fixes, new model or hardware support, or new license
+versions. An update remains governed by the license distributed with that
+update. We are not required to provide an update, model, integration, support,
+service level, hosted service, or continued availability of a particular
+release.
+
+We may offer public-benefit access, services, or Commercial Deployment Rights
+at no cost, at cost, at a discount, through a grant, or case by case. That
+stewardship decision does not expand this license for other deployments.
+
+## 10. Term And Termination
+
+This license begins when you first download, install, run, or use a Public Stack
+distribution that includes it. You may end it by stopping use and deleting your
+copies.
+
+The license terminates automatically if you materially breach it. If the breach
+is reasonably curable and does not involve intentional misuse of Protected
+Materials, security controls, keys, marks, redistribution, or Commercial
+Deployment Rights, your rights are reinstated if you fully cure the breach
+within 30 days after receiving written notice. We may separately pursue relief
+for a breach or unlawful act.
+
+On termination, you must stop using and delete the Public Stack and our
+Protected Materials in your possession or control. Termination does not require
+deletion of your original data or outputs, but continued access may depend on
+software you no longer have a right to use. Sections intended by their nature
+to survive, including ownership, restrictions, disclaimers, liability limits,
+and general terms, survive termination.
+
+## 11. Disclaimer Of Warranties
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE PUBLIC STACK IS PROVIDED "AS IS"
+AND "AS AVAILABLE," WITH ALL FAULTS AND WITHOUT WARRANTIES OR CONDITIONS OF ANY
+KIND. LOKAI SOVEREIGN LLC DISCLAIMS ALL EXPRESS, IMPLIED, AND STATUTORY
+WARRANTIES, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE,
+NONINFRINGEMENT, ACCURACY, SECURITY, AVAILABILITY, COMPATIBILITY, AND RESULTS.
+
+WE DO NOT WARRANT THAT OUTPUTS ARE CORRECT, COMPLETE, SAFE, UNIQUE, LAWFUL, OR
+FIT FOR RELIANCE; THAT A MODEL, PLUGIN, INTEGRATION, OR HARDWARE BACKEND WILL
+WORK; OR THAT THE PUBLIC STACK WILL BE UNINTERRUPTED OR ERROR-FREE. YOU ARE
+RESPONSIBLE FOR BACKUPS, VALIDATION, ACCESS CONTROLS, HUMAN REVIEW, AND SAFE
+DEPLOYMENT.
+
+Some jurisdictions do not allow certain disclaimers. Mandatory rights that
+cannot lawfully be disclaimed remain unaffected.
+
+## 12. Limitation Of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, LOKAI SOVEREIGN LLC AND ITS MEMBERS,
+MANAGERS, CONTRIBUTORS, CONTRACTORS, AND LICENSORS WILL NOT BE LIABLE FOR ANY
+INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE, OR CONSEQUENTIAL DAMAGES;
+LOSS OF PROFITS, REVENUE, BUSINESS, GOODWILL, DATA, MODELS, OUTPUTS, OR USE; OR
+COSTS OF SUBSTITUTE SERVICES, ARISING FROM OR RELATED TO THE PUBLIC STACK OR
+THIS LICENSE, UNDER ANY THEORY OF LIABILITY, EVEN IF ADVISED OF THE POSSIBILITY.
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THEIR TOTAL AGGREGATE LIABILITY ARISING
+FROM OR RELATED TO THE PUBLIC STACK OR THIS LICENSE WILL NOT EXCEED THE GREATER
+OF THE AMOUNT YOU PAID DIRECTLY TO LOKAI SOVEREIGN LLC FOR THE PUBLIC STACK
+DURING THE 12 MONTHS BEFORE THE EVENT GIVING RISE TO LIABILITY OR USD $100.
+
+These limits do not apply where liability cannot lawfully be limited.
+
+## 13. Ownership And Marks
+
+The Public Stack and Protected Materials are licensed, not sold. Lokai
+Sovereign LLC and its licensors retain all rights not expressly granted. No
+implied license arises by estoppel, exhaustion, publication, delivery of a
+compiled artifact, or otherwise except as required by law.
+
+Lokai names, logos, sigils, badges, product appearance, and related marks are
+not licensed except for truthful reference as stated in this license. No right
+to claim endorsement, certification, partnership, or official status is
+granted.
+
+## 14. General Terms
+
+You may not assign or transfer this license or rights under it without our prior
+written consent. We may assign it in connection with a merger, reorganization,
+sale of substantially all relevant assets, or successor to the Public Stack.
+
+Oregon law governs this license, without regard to conflict-of-law rules. Any
+dispute that may lawfully be subject to an exclusive forum must be brought in a
+state or federal court located in Oregon, and the parties consent to personal
+jurisdiction there. Mandatory consumer-protection or forum rights that cannot
+lawfully be waived remain unaffected.
+
+If a provision is unenforceable, it will be enforced to the maximum lawful
+extent and the remaining provisions will continue. A waiver must be in writing
+and applies only to the specific instance. Headings are for convenience. The
+words "including" and "includes" are not limiting.
+
+This license and any notices expressly incorporated into it are the entire
+agreement for the Public Stack rights granted here. A separate signed
+commercial, partner, support, or services agreement controls to the extent it
+expressly conflicts for its covered deployment.
+
+Questions about commercial rights or this license may be sent to
+licensing@lokai.io.
+
+Version 1.0 becomes effective for a Public Stack release when Lokai Sovereign
+LLC first publishes that release with this approved license text.
