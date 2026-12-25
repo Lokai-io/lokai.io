@@ -62,8 +62,8 @@
           <h1 id="hero-title">Lokai</h1>
           <p class="hero-statement">Your hardware. Your call.</p>
           <p class="hero-copy">
-            Make a video in your browser, try a sample task, or build on the engine.
-            See how Lokai brings local models, tools and your decisions into one workspace.
+            Edit a video on your device or try a sample task. See how the Lokai workspace
+            puts local models and tools to work with your permission.
           </p>
           <div class="hero-actions" aria-label="Launch actions">
             <a class="button button-primary" href="Lokai-Studio.html">Open Studio</a>
@@ -200,7 +200,7 @@
               Run a model on your own computer. Bring in another machine you trust when a job
               needs more memory. Connect a cloud service only if you want to share work with it.
             </p>
-            <p class="control-footnote">No Lokai account is needed to use Studio or run the engine examples.
+            <p class="control-footnote">No Lokai account is needed for Studio or the sample tasks.
               Keep your own access keys. Decide which tools can act on your behalf and what each one can reach.</p>
           </div>
           <div class="engine-notes" aria-label="How Lokai supports a model">
@@ -400,8 +400,8 @@ Call   Mom</textarea>
               <div>
                 <dt>Older Linux desktop <span>Separate experiment</span></dt>
                 <dd>After the same 2,106-token prompt, Qwen3 4B Q4 ran at 34.12 decode steps/s on a 3 GiB
-                  Radeon and 21.76 on a GTX 960. Both missed a task detail. The engine source includes a
-                  Vulkan check, not the model or a desktop chat app.</dd>
+                  Radeon and 21.76 on a GTX 960. Both missed a task detail. A separate
+                  Vulkan check tested the calculations, not the quality of the answers.</dd>
               </div>
               <div>
                 <dt>GPU server <span>Separate experiment</span></dt>
@@ -419,18 +419,20 @@ Call   Mom</textarea>
             <p class="section-label">Make it yours</p>
             <h2 id="build-title">Build on the hardware you already have.</h2>
             <p>
-              Start with a small test. Find out what your device can do, then change one part of the engine
-              without having to rebuild the whole workspace. Your experiments can stay private.
+              <!-- preview-build:start -->
+              You can use Studio and the sample tasks here today. The AI workspace is still in testing.
+              The engine source is not yet a public download. Here&rsquo;s what we&rsquo;re testing on our own machines.
+              <!-- preview-build:end -->
             </p>
           </div>
           <!-- engine-download -->
           <div class="extension-grid">
             <article class="extension-card">
               <p class="extension-index">01 / Hardware</p>
-              <h3>Try an older graphics card.</h3>
+              <h3>Test an older graphics card.</h3>
               <p>
-                Run the Vulkan example without downloading a model. It checks the card’s calculations
-                against a CPU result. Use that comparison to test your own changes.
+                Compare the same calculation on a graphics card and a CPU before loading a model.
+                A fast result only counts if it also gives the right answer.
               </p>
             </article>
             <article class="extension-card">
@@ -451,10 +453,11 @@ Call   Mom</textarea>
             </article>
             <article class="extension-card">
               <p class="extension-index">04 / Community</p>
-              <h3>Share a result if you choose.</h3>
+              <h3>Help improve this site.</h3>
               <p>
-                Keep your changes private or contribute through a GitHub pull request. For a problem,
-                a small example with invented data is enough. Keep personal files out of public posts.
+                Found a confusing step or a layout problem? Suggest a change to
+                <a href="https://github.com/Lokai-io/lokai.io/pulls" rel="noreferrer">the website on GitHub</a>.
+                Use examples with invented data so personal files stay private.
               </p>
             </article>
           </div>
@@ -605,7 +608,7 @@ Call   Mom</textarea>
             </details>
             <details>
               <summary>Do I need a Lokai account?</summary>
-              <p>No company account for Studio or the engine. The full workspace has its own local sign-in, managed on your equipment. Connecting an outside service may require an account with that provider.</p>
+              <p>No. Open Studio or try a sample task without signing in. The full workspace has its own local sign-in, managed on your equipment. Connecting an outside service may require an account with that provider.</p>
             </details>
             <details>
               <summary>Can a family or team share a computer?</summary>
@@ -626,7 +629,7 @@ Call   Mom</textarea>
             <details>
               <summary>Is Lokai open source?</summary>
               <!-- preview-license:start -->
-              <p>Studio is freeware. The full workspace is separate. Its private map-making and signing tools are not included in Studio.</p>
+              <p>Studio is freeware, not open source. You can see the website files on GitHub. The inference engine is a separate project, and its source is not included here.</p>
               <!-- preview-license:end -->
             </details>
             <details>
@@ -635,15 +638,15 @@ Call   Mom</textarea>
             </details>
             <details>
               <summary>Who would qualify for free use?</summary>
-              <p>Our goal for the full workspace is no-cost use for people, families, community groups and businesses with up to US$1 million in annual revenue. We also want government, schools, hospitals and public services to qualify regardless of size. That is a proposal for the workspace, not a limit on the engine or a change to Studio&rsquo;s license. Each download has its own terms.</p>
+              <p>Our goal for the full workspace is no-cost use for people, families, community groups and businesses with up to US$1 million in annual revenue. We also want government, schools, hospitals and public services to qualify regardless of size. That is a proposal for the workspace. Studio has its own license under License and credits in the editor.</p>
             </details>
             <details>
-              <summary>Can I keep using an agent harness I already know?</summary>
-              <p>Start with the included instructions for agents. Ask yours to run an example on your machine, explain the result and propose a change. Connecting it to the full workspace requires a compatible integration.</p>
+              <summary>Can I use my own AI assistant?</summary>
+              <p>Yes. For example, ask your assistant to draft captions, then edit them in Studio. Connecting an assistant directly to the full workspace requires a compatible integration.</p>
             </details>
             <details>
               <summary>Can developers add hardware, models, or optimizations?</summary>
-              <p>You can experiment privately with engine modules, backends and model formats under the applicable license. A working build is a starting point. To compare results, tell us the model, format, hardware, workload and what changed.</p>
+              <p>The engine separates how a model is stored from how a device runs it. That lets a developer change one part, such as graphics card support, without rebuilding the whole workspace. Studio runs on its own and does not install the engine.</p>
             </details>
           </div>
         </div>
