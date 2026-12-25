@@ -41,6 +41,26 @@ context tokens, not an instrumented benchmark. It is labeled accordingly.
 
 ## Hardware and scope
 
+### Qwen4 Million-Token Session
+
+Qwen4 35B A3B with the native mixed-precision source-derived pack reached
+1,008,611 retained rows on the RTX 3090. These records come from a source-assisted
+synthetic task with 43,900 orders, not unaided recall or a single cold million-token
+prompt. The first turn processed 498,102 new tokens at 2,759.1 tokens/s and decoded
+194 steps at 81.73 steps/s. The second appended 509,514 tokens while reusing
+498,296, at 1,995.0 tokens/s prefill and 62.40 steps/s decode, retaining 1,008,124.
+The next turn reused all 1,008,124 rows, appended 324, and generated 163 steps at
+80.99 steps/s. It completed in 3.707 seconds overall and retained 1,008,611 rows.
+
+No MTP was used. Native prompt phase for the 324-row append was about 726 ms;
+the 446 tokens/s rate describes only that small append, not rereading a million
+tokens. Later action-scope changes re-grounded a smaller working context. This
+was a private server route and does not extend the Windows CPU app's admitted
+capacity. The recorded report SHA-256 is
+`5ccbe1b077385dd546a838e441a8ce5f671e4ab6195978e4132e2a8cb278156e`.
+
+### Devices
+
 The server GPU was one RTX 3090 with 24 GB on a PCIe Gen 3 platform.
 Our unit used a community driver/compute configuration; these are measurements
 of that machine, not a guarantee for a stock driver or a different system.

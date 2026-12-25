@@ -46,3 +46,19 @@ copy?.addEventListener("click", async () => {
     state.textContent = "Command selected. Use Copy to keep it.";
   }
 });
+document.querySelector('[data-copy-email]')?.addEventListener('click', async () => {
+  const address = document.querySelector('[data-contact-email]');
+  const status = document.querySelector('#contact [role="status"]');
+  if (!address || !status) return;
+  try {
+    await navigator.clipboard.writeText(address.textContent.trim());
+    status.textContent = 'Email address copied. Paste it into your email service.';
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents(address);
+    const selection = window.getSelection();
+    selection?.removeAllRanges();
+    selection?.addRange(range);
+    status.textContent = 'Address selected. Use Copy, then paste it into your email service.';
+  }
+});
