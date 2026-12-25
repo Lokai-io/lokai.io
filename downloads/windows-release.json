@@ -1,0 +1,39 @@
+{
+  "schema": "lokai.public-windows-download.v1",
+  "version": "2026.12.25",
+  "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-windows-2026.12.25",
+  "source_commit": "d764b743c35a244ab982444b0c8e8a633bc54c23",
+  "bundle": {
+    "name": "Lokai-Windows-x64-2026.12.25.zip",
+    "sha256": "61de03727cad02ac3539b77057e016826de3907b7a135f25e5399fb2b1ce0e13",
+    "bytes": 105402593,
+    "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.25/Lokai-Windows-x64-2026.12.25.zip"
+  },
+  "assets": [
+    {
+      "name": "Lokai-Windows-x64-2026.12.25.zip",
+      "sha256": "61de03727cad02ac3539b77057e016826de3907b7a135f25e5399fb2b1ce0e13",
+      "bytes": 105402593,
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.25/Lokai-Windows-x64-2026.12.25.zip"
+    },
+    {
+      "name": "release_manifest_2026.12.25_20261225_014809.signed.json",
+      "sha256": "32bb75e08aac106d1c45c86030324a68eabc096f06cbd68d383d9ebd1d0d38d2",
+      "bytes": 596,
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.25/release_manifest_2026.12.25_20261225_014809.signed.json"
+    },
+    {
+      "name": "release_signing_public_725b581025ee9ece.pem",
+      "sha256": "1452ef3e3665d13b19dcc62fb80dddcada24ff97fa0d3aaa0f5687ee360fc5cc",
+      "bytes": 113,
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.25/release_signing_public_725b581025ee9ece.pem"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "sha256": "4fc6b4842d1445d7eca0294b02ce1f114101a48fa8ece7dc58e9ed81037c7bed",
+      "bytes": 331,
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.25/SHA256SUMS.txt"
+    }
+  ],
+  "runtime": "Qwen3 4B Instruct 2507 Q8 / CPU"
+}
