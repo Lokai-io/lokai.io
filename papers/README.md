@@ -1,8 +1,10 @@
 # Lokai Papers And Evidence
 
-Read the public editions online without installing Lokai. These editions also
-accompany the complete app. They separate architecture and intended benefits
-from measured results; later reading notes preserve the earlier work's scope.
+Read the public editions online without installing Lokai. The core papers also
+accompany the complete app; this online index can receive new companions between
+app releases. Each download's inventory identifies its included editions. The
+papers separate architecture and intended benefits from measured results;
+later reading notes preserve the earlier work's scope.
 
 ## The Papers
 
@@ -32,6 +34,12 @@ working papers. Publishing a companion does not promote an experimental path.
 - [ASR evidence status](ASR_EVIDENCE_STATUS.md): routing comparisons, observed outcomes and remaining questions.
 - [Benchmark protocol](BENCHMARK_SPEC_SPEED_COHERENCE_PUBLIC.md): report speed together with useful, coherent output.
 - [System glossary](SYSTEM_GLOSSARY.md): Aether Stream Router (ASR), Universal Stream Engine (USE), and Tensor Shard Engine (TSE).
-- [Current measured hardware and context](https://lokai.io/performance.html).
+- [Current measured hardware and context](https://lokai.io/#performance).
+
+## Install Across Devices
+
+- [Apps, models and linking devices](DISTRIBUTION_PLAN.md): what comes in the
+  complete app, which platforms have public downloads, and when another device
+  needs only a browser versus its own local runtime.
 
 [Get Lokai](https://lokai.io/#download) | [Model library](https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog) | [Engine source](https://github.com/Lokai-io/lokai-engine)
