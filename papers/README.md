@@ -14,6 +14,19 @@ from measured results; later reading notes preserve the earlier work's scope.
 | [Global Impact](GLOBAL_IMPACT_WHITEPAPER_PUBLIC.md) | Local ownership, access and intended public benefits. |
 | [Execution Spine Study](EXECUTION_SPINE_WHITEPAPER_PUBLIC.md) | Measured execution and memory-placement results on older graphics cards. |
 
+## Adapters And Sparsity
+
+- [Logit adapters](LOGIT_ADAPTER_PUBLIC.md): the reviewed public companion to
+  the adapter research, including what was tested and how to compare a base
+  model with and without an adapter.
+- [Tensor sparsity](TENSOR_SPARSITY_PUBLIC.md): tensor-level evidence,
+  predictive residency and the experimental Tensor Shard Engine. This explains
+  the architecture and its evidence boundary, not a claim that every model
+  already skips additional computation.
+
+These public companions are distinct from the longer historical/internal
+working papers. Publishing a companion does not promote an experimental path.
+
 ## Check The Evidence
 
 - [ASR evidence status](ASR_EVIDENCE_STATUS.md): routing comparisons, observed outcomes and remaining questions.
