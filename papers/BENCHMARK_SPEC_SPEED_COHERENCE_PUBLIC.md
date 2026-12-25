@@ -13,7 +13,7 @@ separately. Record actual hardware placement, history precision, and the
 model, tokenizer, module and build identities for both runs.
 
 ## Why this exists
-Most benchmarks only publish throughput (`tok/s`) and latency.
+Most benchmarks only publish throughput (`tok/s`) and latency.  
 This spec requires **speed + output stability** so optimization claims are defensible.
 
 ## Claim Rules
@@ -90,3 +90,4 @@ Notes: <bottleneck moved from X to Y>
 - “Optimization accepted with exact parity on required artifacts.”
 - “Speedup measured on locked benchmark lanes with reproducible metadata.”
 - “Current bottleneck moved from `<X>` to `<Y>` based on profile traces.”
+

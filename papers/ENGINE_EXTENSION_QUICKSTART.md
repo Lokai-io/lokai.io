@@ -1,6 +1,6 @@
 # Engine Extension Quickstart
 
-Status: public modular-engine guide; reviewed execution-source closure selected.
+Status: public modular-engine guide; reviewed execution-source closure selected.  
 Updated: 2026-12-20.
 
 This guide is the shortest supported path from a clean checkout to a model,
