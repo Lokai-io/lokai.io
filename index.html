@@ -5,22 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Open Lokai Studio to edit a video on your device. Try a sample task, see how the local AI workspace works, and build on your own hardware."
+      content="Run AI on hardware you own. Give Lokai a job, let it check its work and turn your routines into tools. Try the free demos and video editor. No sign-up."
     />
     <meta name="theme-color" content="#11130f" />
-    <meta property="og:title" content="Lokai | Local AI on your hardware" />
+    <meta property="og:title" content="Lokai | An AI partner you own" />
     <meta
       property="og:description"
-      content="See how a local AI workspace can run a task on your hardware, ask for approval and show what happened."
+      content="Give Lokai a job, not a list of clicks. It can work with your files, check the result and help you build tools you keep."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://lokai.io/" />
     <meta property="og:image" content="https://lokai.io/assets/lokai-local-workspace-hero.png" />
-    <title>Lokai | Local AI on your hardware</title>
+    <title>Lokai | An AI partner you own</title>
     <link rel="icon" href="assets/lokai-charms-sigil.svg" type="image/svg+xml" />
     <link rel="manifest" href="site.webmanifest" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css?v=partner-1" />
+    <script src="script.js?v=partner-1" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -42,50 +42,179 @@
         <span></span><span></span><span></span>
       </button>
       <nav id="site-navigation" class="site-nav" aria-label="Primary navigation" data-menu>
-        <a href="#useful">What it does</a>
+        <a href="#proof">Try it</a>
         <a href="#how">How it works</a>
-        <a href="#proof">Proof</a>
-        <a href="#build">Build</a>
-        <a href="#services">Services</a>
-        <a href="#access">Get started</a>
+        <a href="#useful">Everyday uses</a>
+        <a href="#build">Make it yours</a>
+        <a href="#services">For teams</a>
+        <a class="menu-today" href="#access">What can I use today?</a>
         <a href="#faq">FAQ</a>
         <a class="menu-return" href="#top">Back to top</a>
       </nav>
-      <a class="header-action" href="Lokai-Studio.html">Open Studio</a>
+      <a class="header-action" href="#access">Available now</a>
     </header>
 
     <main id="main">
       <section id="top" class="hero" aria-labelledby="hero-title">
         <div class="hero-shade" aria-hidden="true"></div>
         <div class="hero-content page-width">
-          <p class="eyebrow">Local AI workspace</p>
-          <h1 id="hero-title">Lokai</h1>
-          <p class="hero-statement">Your hardware. Your call.</p>
+          <p class="eyebrow">Lokai &nbsp; / &nbsp; Local AI for everyday work</p>
+          <h1 id="hero-title">An AI partner<br /> <em>you own.</em></h1>
           <p class="hero-copy">
-            Edit a video on your device or try a sample task. See how the Lokai workspace
-            puts local models and tools to work with your permission.
+            Give Lokai a job. It runs on your own hardware, brings the right files and tools together,
+            checks its work and tries to fix mistakes as it goes.
           </p>
-          <div class="hero-actions" aria-label="Launch actions">
-            <a class="button button-primary" href="Lokai-Studio.html">Open Studio</a>
+          <p class="hero-choice">Your data stays yours. <a href="#how">You choose how much it does.</a></p>
+          <div class="hero-actions" aria-label="Try Lokai">
             <!-- preview-action:start -->
-            <a class="button button-secondary" href="#proof">Try a sample task</a>
+            <a class="button button-primary" href="#proof">Try a task <span aria-hidden="true">&darr;</span></a>
             <!-- preview-action:end -->
+            <a class="button button-secondary" href="Lokai-Studio.html">Open Studio</a>
           </div>
           <!-- preview-status:start -->
-          <p class="launch-note"><span aria-hidden="true"></span> Studio runs on this device &middot; No sign-up</p>
+          <p class="launch-note"><span aria-hidden="true"></span> Free demos and video editor. No sign-up. Full workspace in testing.</p>
           <!-- preview-status:end -->
         </div>
       </section>
 
-      <section class="intro-band" aria-labelledby="intro-title">
-        <div class="page-width intro-layout">
-          <p class="section-label">What is Lokai?</p>
-          <div>
-            <h2 id="intro-title">A partner for the work, not another tab to manage.</h2>
+      <section id="proof" class="section proof-section" aria-labelledby="recipe-heading">
+        <div class="page-width">
+          <article class="recipe-story" aria-labelledby="recipe-heading">
+            <div class="recipe-story-copy">
+              <p class="proof-status">Try it here &nbsp; / &nbsp; Field notes</p>
+              <h2 id="recipe-heading">Turn a chore into<br /> a tool you keep.</h2>
+              <p>We asked Lokai to tidy up our notes. One AI built a checklist tool. Another added sorting. Lokai tested and saved both versions.</p>
+              <p>Four more runs, each <strong>under half a second</strong>. No AI needed to run it again.</p>
+              <p class="recipe-hint">Try your own notes or switch the list style.</p>
+              <details class="recipe-proof">
+                <summary>See the original test and times</summary>
+                <p>In a private workspace test, Qwen4 35B proposed the steps and Qwen 3.8 27B
+                  revised them. A test checked each version against an example before saving.
+                  We ran the saved steps four times in separate conversations, including after
+                  a rollback. Each took 0.29 to 0.42 seconds, with no model call.
+                  Those times exclude creating and editing the tool.</p>
+                <p>We also downloaded the numbered version from this page, opened it in Projects in a test installation
+                  and ran it on a new list. The result matched what the browser showed.</p>
+              </details>
+            </div>
+            <div class="recipe-pad" hidden>
+              <label for="recipe-notes">Your notes</label>
+              <textarea id="recipe-notes" maxlength="4096" rows="4" spellcheck="false" autocomplete="off"
+                autocapitalize="off" dir="auto">Water   trees
+Pick   apples
+Water trees
+Call   Mom</textarea>
+              <fieldset>
+                <legend>Show each task once</legend>
+                <label><input type="radio" name="recipe-version" value="checklist" checked />Checklist</label>
+                <label><input type="radio" name="recipe-version" value="number" />Numbered A&ndash;Z</label>
+              </fieldset>
+              <div class="recipe-result">
+                <strong role="status"></strong>
+                <pre dir="auto"></pre>
+              </div>
+              <div class="recipe-controls">
+                <button type="button" data-reset>Reset sample</button>
+                <button type="button" data-clear>Clear</button>
+                <a download="Lokai-checklist.txt" hidden>Save my list</a>
+              </div>
+              <small>Browser demo, not a live AI. Your notes stay on this device.
+                You can also <a download="Lokai-field-notes.json">save the tool for Lokai</a> without your notes.</small>
+            </div>
+            <noscript><p>Example: &ldquo;Water trees, Pick apples, Water trees&rdquo; becomes
+              &ldquo;1. Pick apples, 2. Water trees&rdquo; in the revised tool.</p></noscript>
+          </article>
+        </div>
+      </section>
+
+      <section id="how" class="section section-ink" aria-labelledby="how-title">
+        <div class="page-width job-layout">
+          <div class="job-story">
+            <p class="section-label section-label-green">Working with Lokai</p>
+            <h2 id="how-title">How far should it go?</h2>
+            <p>Choose <strong>high autonomy</strong> and Lokai can work through a job on its own within your rules. It can retry a failed step or ask you about a decision it can&rsquo;t make.</p>
+            <p>Try the same job three ways.</p>
+          </div>
+          <div class="job-example">
+            <p class="job-prompt">&ldquo;Get tomorrow&rsquo;s deliveries ready.&rdquo;</p>
+            <fieldset aria-describedby="job-caption">
+              <legend>Try a way of working</legend>
+              <input type="radio" name="role" id="handle" checked />
+              <label for="handle">Handle it</label>
+              <input type="radio" name="role" id="review" />
+              <label for="review">Draft it</label>
+              <input type="radio" name="role" id="advice" />
+              <label for="advice">Advise me</label>
+              <div class="job-results">
+                <div class="handle-result">
+                  <h3>Get the list ready. Flag one problem.</h3>
+                  <ol>
+                    <li>Match the orders to the addresses in your records.</li>
+                    <li>Check for duplicates and save the delivery list.</li>
+                    <li>Flag one order with two different addresses. Which one is right?</li>
+                  </ol>
+                </div>
+                <div class="review-result">
+                  <h3>Bring me a plan I can edit.</h3>
+                  <ol>
+                    <li>Read the orders and group them by neighborhood.</li>
+                    <li>Show a draft with the two addresses side by side.</li>
+                    <li>Wait for my review before changing the delivery list.</li>
+                  </ol>
+                </div>
+                <div class="advice-result">
+                  <h3>Help me think it through.</h3>
+                  <ol>
+                    <li>Ask about the truck, the load and delivery times.</li>
+                    <li>Suggest an order for the stops and explain why.</li>
+                    <li>Leave the files and scheduling to me.</li>
+                  </ol>
+                </div>
+              </div>
+            </fieldset>
+            <p id="job-caption">An example, not a live order. Your workspace rules still apply.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section autonomy-section" aria-labelledby="choice-title">
+        <div class="page-width autonomy-layout">
+          <div class="autonomy-copy">
+            <p class="section-label">While the work is happening</p>
+            <h2 id="choice-title">What if the AI gets it wrong?</h2>
             <p class="large-copy">
-              The workspace pairs a model with tools for the job. Ask it to organize a list,
-              review a change before it happens, then reopen the result. <a href="#behind-the-page">How Qwen helped write this page.</a>
+              Lokai checks more than the final answer. A part called <strong>Warden</strong> watches
+              as the model runs. It can catch a model stuck repeating itself and stop the loop.
             </p>
+            <p class="control-footnote">If a tool says it saved a file, Lokai can check the file.
+              If the check fails, it can send the problem back for a fix. You can see
+              what ran and what changed. You can check the result yourself, too.</p>
+          </div>
+          <div class="engine-notes" aria-label="Inside the workspace">
+            <details name="inside-lokai" open>
+              <summary>How does it know what to use?</summary>
+              <p>Lokai&rsquo;s organizer, ASR, matches the job to models, tools and the computers you connect.
+                It can bring in the relevant lines from your notes as the work changes.
+                That gives the AI something specific to work from instead of guessing.</p>
+            </details>
+            <details name="inside-lokai">
+              <summary>What if one model needs help?</summary>
+              <p>Lokai can show the model what failed so it can try again. If another model is better suited,
+                Lokai can suggest a handoff or switch when your settings allow it. You can also step in,
+                change direction or pick up the saved task later.</p>
+            </details>
+            <details name="inside-lokai">
+              <summary>Can it learn how I do things?</summary>
+              <p>Save a set of steps for a routine job. For work that needs judgment, choose examples
+                in the Learning Lab to train a small add-on called an adapter. On compatible models,
+                Lokai can use it for that kind of work. Compare the results before keeping it.</p>
+            </details>
+            <details name="inside-lokai">
+              <summary>Can it use an account I&rsquo;m signed into?</summary>
+              <p>With Browser Companion, you can let Lokai work in a supported browser tab you choose.
+                For example, it can read an order page to help compare prices. A site still sees
+                what you send it. Reading a price is different from placing an order.</p>
+            </details>
           </div>
         </div>
       </section>
@@ -93,149 +222,40 @@
       <section id="useful" class="section section-light" aria-labelledby="useful-title">
         <div class="page-width">
           <div class="section-heading">
-            <p class="section-label">Useful by design</p>
-            <h2 id="useful-title">Start with what you need done.</h2>
-            <p>
-              Try a small project with a sample file. Check the result before giving a tool
-              access to anything more important.
-            </p>
+            <p class="section-label">Around the house, at work, on the go</p>
+            <h2 id="useful-title">What would you ask Lokai?</h2>
           </div>
           <div class="use-case-grid">
             <article class="use-case">
-              <p class="use-case-number">01</p>
-              <h3>Run a project</h3>
-              <p>Carry goals, files, decisions, tools, and next actions across sessions instead of rebuilding context every time.</p>
+              <p class="use-case-number">Research</p>
+              <h3>&ldquo;Is this part worth buying?&rdquo;</h3>
+              <p>Compare a listing with the manual you already have. Let Browser Companion check a site you choose, even one you sign into.</p>
             </article>
             <article class="use-case">
-              <p class="use-case-number">02</p>
-              <h3>Make something</h3>
-              <p>Describe a graphic in chat, review the proposed action and save the result locally.</p>
+              <p class="use-case-number">Family</p>
+              <h3>&ldquo;Help me talk to Dad.&rdquo;</h3>
+              <p>Speak in English and hear it in Persian. We tested two-way spoken translation on an Android phone without a desktop.</p>
             </article>
             <article class="use-case">
-              <p class="use-case-number">03</p>
-              <h3>Use your own hardware</h3>
-              <p>Start on one computer. Connect a compatible second device when you want to share the workload.</p>
+              <p class="use-case-number">Projects</p>
+              <h3>&ldquo;Where did we leave off?&rdquo;</h3>
+              <p>Reopen a job, bring back its notes and change one detail without rebuilding the whole list. <a href="#calls">Try a call list</a>.</p>
             </article>
             <article class="use-case">
-              <p class="use-case-number">04</p>
-              <h3>Keep a trusted record</h3>
-              <p>See the decisions, tool actions, runtime evidence, and approvals that matter without exposing internal noise.</p>
+              <p class="use-case-number">Creating</p>
+              <h3>&ldquo;Show how I made this.&rdquo;</h3>
+              <p>Get help drafting a script. Then add your own voice and captions to a video in <a href="Lokai-Studio.html">Studio</a>. Edit it right here, even offline.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <section id="how" class="section section-ink" aria-labelledby="how-title">
+      <section id="calls" class="section casebook" aria-labelledby="examples-title">
         <div class="page-width">
-          <div class="section-heading section-heading-wide">
-            <p class="section-label section-label-green">How it works</p>
-            <h2 id="how-title">From a request to a result you can check.</h2>
-            <p>
-              A model can suggest what to do. Separate rules decide whether a tool can actually do it.
-              You choose what to connect and when to grant permission.
-            </p>
-          </div>
-          <ol class="system-flow">
-            <li>
-              <span class="flow-index">1</span>
-              <div>
-                <p class="flow-kicker">Ask</p>
-                <h3>Describe what you want.</h3>
-                <p>For example, “Find the delivery instructions in this project.” Lokai looks for relevant information in the sources you have connected.</p>
-              </div>
-            </li>
-            <li>
-              <span class="flow-index">2</span>
-              <div>
-                <p class="flow-kicker">Review</p>
-                <h3>Decide what can change.</h3>
-                <p>Reading a note and saving an edited copy are different actions. If a step needs permission, review it in the conversation.</p>
-              </div>
-            </li>
-            <li>
-              <span class="flow-index">3</span>
-              <div>
-                <p class="flow-kicker">Resume</p>
-                <h3>See what happened.</h3>
-                <p>Check the result, the tools used and any approval record. Reopen a saved project when you are ready to continue.</p>
-              </div>
-            </li>
-          </ol>
-        </div>
-      </section>
-
-      <section class="partner-section" id="behind-the-page" aria-labelledby="partner-title">
-        <div class="page-width partner-layout">
-          <div class="partner-copy">
-            <p class="section-label">Beyond chat &middot; The making of this page</p>
-            <h2 id="partner-title">The model drafts.<br />You decide.</h2>
-            <p>
-              A local Qwen model drafted this section on our GPU. Its first revision mixed up
-              two tests. We checked the records, explained the difference and reopened the
-              conversation. Qwen revised the file. The decision to publish stayed with us.
-            </p>
-          </div>
-          <figure class="partner-readback">
-            <figcaption>Inside one revision <span>Qwen 3.8 &middot; 27B &middot; Local GPU</span></figcaption>
-            <div class="partner-meter" aria-hidden="true"><span></span></div>
-            <dl class="partner-metrics">
-              <div><dt>Context reused</dt><dd>48,478</dd></div>
-              <div><dt>New input</dt><dd>2,492</dd></div>
-            </dl>
-            <p>Lokai kept 48,478 rows of prior context. For this step the model only had to process 2,492 new input tokens.</p>
-            <details>
-              <summary>How fast was this step?</summary>
-              <p>In the final call of the first revision, the GPU processed 393 new input tokens per second and generated 830 tokens at 22.6 tokens per second. The full revision took just under six minutes, including project work and other model calls.</p>
-            </details>
-          </figure>
-        </div>
-      </section>
-
-      <section class="section autonomy-section" aria-labelledby="choice-title">
-        <div class="page-width autonomy-layout">
-          <div class="autonomy-copy">
-            <p class="section-label">Inside the workspace</p>
-            <h2 id="choice-title">You choose what connects.</h2>
-            <p class="large-copy">
-              Run a model on your own computer. Bring in another machine you trust when a job
-              needs more memory. Connect a cloud service only if you want to share work with it.
-            </p>
-            <p class="control-footnote">No Lokai account is needed for Studio or the sample tasks.
-              Keep your own access keys. Decide which tools can act on your behalf and what each one can reach.</p>
-          </div>
-          <div class="engine-notes" aria-label="How Lokai supports a model">
-            <details name="inside-lokai" open>
-              <summary>How does a task find the right tools?</summary>
-              <p>ASR is Lokai's routing layer. It helps match a request to available models, relevant project material and allowed tools. A clear sorting task can run without asking a model at all.</p>
-            </details>
-            <details name="inside-lokai">
-              <summary>Who decides what can run?</summary>
-              <p>You set the permissions. A model proposing an edit does not grant it permission to write. The controller checks the action. On supported models, Warden also watches generation for stop signals and repetition.</p>
-            </details>
-            <details name="inside-lokai">
-              <summary>How can I check the work?</summary>
-              <p>Open the receipt to see recorded actions and results. For developers, Lokai can trace individual model arrays, called tensors. A backend can still group calculations together to move less data.</p>
-            </details>
-            <details name="inside-lokai">
-              <summary>Can I teach it my way of working?</summary>
-              <p>Start with your own files, instructions and tools. On compatible models, an optional logit adapter can adjust the scores a model gives its next words without replacing its base weights. Test it on a real job before relying on it.</p>
-            </details>
-          </div>
-        </div>
-      </section>
-
-      <section id="proof" class="section proof-section" aria-labelledby="proof-title">
-        <div class="page-width">
-          <div class="section-heading">
-            <p class="section-label">Inside the workspace &middot; December 2026</p>
-            <h2 id="proof-title">What changed, and who decided?</h2>
-            <p>
-              Try a list, reuse a task, and see where Lokai paused for permission.
-            </p>
-          </div>
+          <h2 id="examples-title">Pick up where you left off.</h2>
           <article class="callback-demo" aria-labelledby="callback-title">
             <div>
-              <p class="proof-status">Windows test &middot; Service desk</p>
+              <p class="proof-status">A second example &nbsp; / &nbsp; Call list</p>
               <h3 id="callback-title">One call moved.<br />Keep the other 15.</h3>
               <p>We gave Lokai a log with 152 entries. It found the 16 marked for a call back.
                 After we reopened the conversation, we asked it to move Stone Creek to 15:05.</p>
@@ -287,58 +307,16 @@
             </div>
             <div class="callback-pilot">
               <span>Want to test a workflow like this? Describe it without sending files.</span>
-              <a href="mailto:licensing@lokai.io?subject=Lokai%20workflow%20pilot&amp;body=I%20would%20like%20to%20discuss%20a%20local%20workflow%20pilot.%0D%0A%0D%0AThe%20task%20we%20want%20to%20simplify%3A%0D%0AWhat%20must%20stay%20on%20our%20devices%3A%0D%0AHow%20we%20would%20check%20the%20result%3A%0D%0A%0D%0AI%20will%20use%20a%20fictional%20example%20instead%20of%20sending%20personal%20records%20or%20confidential%20files.">Draft a pilot request</a>
+              <a href="mailto:licensing@lokai.io?subject=Lokai%20workflow%20pilot&amp;body=I%20would%20like%20to%20discuss%20a%20local%20workflow%20pilot.%0D%0A%0D%0AThe%20task%20we%20want%20to%20simplify%3A%0D%0AWhat%20must%20stay%20on%20our%20devices%3A%0D%0AHow%20we%20would%20check%20the%20result%3A%0D%0A%0D%0AI%20will%20use%20a%20fictional%20example%20instead%20of%20sending%20personal%20records%20or%20confidential%20files.">Email us about your task</a>
             </div>
           </article>
-          <article class="recipe-story" aria-labelledby="recipe-heading">
-            <div class="recipe-story-copy">
-              <p class="proof-status">Project tools &middot; Field notes</p>
-              <h3 id="recipe-heading">Teach it once.<br />Use it tomorrow.</h3>
-              <p>We asked Qwen4 to turn messy notes into a checklist. Then we asked a second
-                model to number the tasks in alphabetical order. We could try the change,
-                keep it or go back.</p>
-              <details class="recipe-proof">
-                <summary>What happened in Lokai?</summary>
-                <p>In a private workspace test, Qwen4 35B proposed the steps and Qwen 3.8 27B
-                  revised them. A test checked each version against an example before saving.
-                  We ran the saved steps four times in separate conversations, including after
-                  a rollback. Each took 0.29 to 0.42 seconds, with no model call.
-                  Those times exclude creating and editing the tool.</p>
-              </details>
-            </div>
-            <div class="recipe-pad" hidden>
-              <label for="recipe-notes">Try a few lines</label>
-              <textarea id="recipe-notes" maxlength="4096" rows="4" spellcheck="false" autocomplete="off"
-                autocapitalize="off" dir="auto">Water   trees
-Pick   apples
-Water trees
-Call   Mom</textarea>
-              <fieldset>
-                <legend>Show each task once</legend>
-                <label><input type="radio" name="recipe-version" value="checklist" checked />Checklist</label>
-                <label><input type="radio" name="recipe-version" value="number" />Numbered A&ndash;Z</label>
-              </fieldset>
-              <div class="recipe-result">
-                <strong role="status"></strong>
-                <pre dir="auto"></pre>
-              </div>
-              <div class="recipe-controls">
-                <button type="button" data-reset>Reset sample</button>
-                <button type="button" data-clear>Clear</button>
-                <a download="Lokai-field-notes.json">Download steps</a>
-              </div>
-              <small>Browser demo, not a live model. Notes stay on this page.
-                Only the tool name and steps go into the file for Projects &gt; Text tools.</small>
-            </div>
-            <noscript><p>Example: &ldquo;Water trees, Pick apples, Water trees&rdquo; becomes
-              &ldquo;1. Pick apples, 2. Water trees&rdquo; in the revised tool.</p></noscript>
-          </article>
+          <details class="example-extra">
+            <summary>What if I want to check a change first?</summary>
           <article class="measured-proof" aria-labelledby="measured-proof-title">
             <div>
-              <p class="proof-status">Local workspace replay</p>
-              <h3 id="measured-proof-title">One request. One permission.</h3>
-              <p>Pick a step to see what happened in the Windows test. This replay won&rsquo;t create a file.</p>
-              <a class="proof-contact" href="#services">Explore deployment services <span aria-hidden="true">&rarr;</span></a>
+              <p class="proof-status">Windows example</p>
+              <h3 id="measured-proof-title">A drawing saved on our PC.</h3>
+              <p>We wanted to review this file before saving it. Follow the actual steps below. This example won&rsquo;t create a file.</p>
             </div>
             <div class="proof-replay">
               <details name="proof-step" open>
@@ -347,43 +325,63 @@ Call   Mom</textarea>
                 <small>Test prompt, paraphrased</small>
               </details>
               <details name="proof-step">
-                <summary><span>02</span> The decision</summary>
-                <p>Lokai paused before writing. The tester chose <strong>Approve action</strong> in the conversation. That permission covered this action only.</p>
+                <summary><span>02</span> Our choice</summary>
+                <p>Lokai paused before saving the drawing. We chose <strong>Approve action</strong> in the conversation.</p>
               </details>
               <details name="proof-step">
-                <summary><span>03</span> The receipt</summary>
+                <summary><span>03</span> What happened</summary>
                 <dl class="measured-proof-metrics">
-                  <div><dt>Result</dt><dd>Local SVG created</dd></div>
-                  <div><dt>Permission</dt><dd>Used once</dd></div>
-                  <div><dt>External actions</dt><dd>None</dd></div>
+                  <div><dt>File</dt><dd>SVG drawing</dd></div>
+                  <div><dt>Saved to</dt><dd>This PC</dd></div>
+                  <div><dt>Outside actions</dt><dd>None</dd></div>
                 </dl>
               </details>
             </div>
-            <p class="measured-proof-boundary">
-              The receipt describes this file creation only. Web search, cloud models and other connected
-              tools have different data boundaries. This page contains no private files or live model connection.
-            </p>
           </article>
-          <div class="proof-columns">
-            <div class="proof-column proof-current">
-              <p class="proof-status">Also tested on Windows</p>
-              <ul>
-                <li>Installed a Qwen3 4B Q8 model and reopened the workspace on CPU.</li>
-                <li>Continued a conversation using retained context and restored a saved task after reload.</li>
-                <li>Built a sample CPU extension and checked its interface without uploading it.</li>
-              </ul>
-            </div>
-            <div class="proof-column proof-expanding">
-              <p class="proof-status">Before the full workspace download</p>
-              <ul>
-                <li>Verify the final release package and its publisher.</li>
-                <li>Repeat setup and model selection without test-only access.</li>
-                <li>Publish results for each supported device, model and configuration.</li>
-              </ul>
-            </div>
+          </details>
+        </div>
+      </section>
+
+      <section id="build" class="section extension-section" aria-labelledby="build-title">
+        <div class="page-width">
+          <div class="section-heading section-heading-wide">
+            <p class="section-label">Make it yours</p>
+            <h2 id="build-title">Start with the computer you have.</h2>
+            <p>
+              Lokai can choose how to run a model based on your processor, graphics card and available memory.
+              Connect a second machine you trust for bigger jobs. They don&rsquo;t have to match.
+            </p>
+            <p class="build-status">
+              <!-- preview-build:start -->
+              The workspace is in testing. The engine source is not yet a public download.
+              <!-- preview-build:end -->
+            </p>
+          </div>
+          <!-- engine-download -->
+          <div class="extension-grid">
+            <article class="extension-card">
+              <p class="extension-index">Your devices</p>
+              <h3>Put an older PC to work.</h3>
+              <p>Keep everyday tasks close by. A bigger model can run on a more powerful machine you connect, even in another room.</p>
+            </article>
+            <article class="extension-card">
+              <p class="extension-index">Your tools</p>
+              <h3>Build the missing step.</h3>
+              <p>Ask Lokai to make a tool for a job you repeat. Test it on a real example, change it or go back to the version you liked.</p>
+            </article>
+            <article class="extension-card">
+              <p class="extension-index">Your examples</p>
+              <h3>Teach it your format.</h3>
+              <p>Choose past work you&rsquo;re proud of. In the Learning Lab, compare how a model writes a new report with and without a custom adapter.</p>
+            </article>
+            <article class="extension-card">
+              <p class="extension-index">Your code</p>
+              <h3>Add support for your hardware.</h3>
+              <p>The engine has parts you can swap. Developers can add a model or make a graphics card run faster without replacing the rest of Lokai.</p>
+            </article>
           </div>
           <details class="proof-devices">
-            <summary>What can I run on my hardware?</summary>
+            <summary>See tests on a mini PC, phone, older desktop and server</summary>
             <p>These are individual tests, not minimum requirements. Pick the device closest to yours.</p>
             <dl>
               <div>
@@ -410,93 +408,98 @@ Call   Mom</textarea>
               </div>
             </dl>
           </details>
+          <details class="engineering">
+            <summary>For builders: how does the engine work?</summary>
+            <p><strong>One engine, different machines.</strong> Models and devices share a common core.
+              A module adds a new way to run a model, such as using a particular graphics card.
+              ASR helps choose a tested setup for the job and the hardware available.</p>
+            <p><strong>See which parts did the work.</strong> Lokai&rsquo;s model format (MLF) keeps
+              individual blocks of numbers, called tensors, separately addressable. The engine can
+              trace which ones it used, group calculations and keep frequently used data close to the processor.</p>
+            <p><strong>Where we&rsquo;re experimenting.</strong> Can we use those records to predict which
+              tensors to fetch next and which calculations we can skip without hurting the answer?
+              That&rsquo;s the goal of tensor-level sparsity. It isn&rsquo;t a default speedup.</p>
+          </details>
+          <p class="extension-boundary">Want to contribute today? <a href="https://github.com/Lokai-io/lokai.io/pulls" rel="noreferrer">Suggest a website change on GitHub</a>. Keep your files and personal data out of public examples.</p>
         </div>
       </section>
 
-      <section id="build" class="section extension-section" aria-labelledby="build-title">
+      <section id="access" class="section access-section" aria-labelledby="access-title">
         <div class="page-width">
           <div class="section-heading section-heading-wide">
-            <p class="section-label">Make it yours</p>
-            <h2 id="build-title">Build on the hardware you already have.</h2>
+            <p class="section-label">No account needed</p>
+            <h2 id="access-title">What can I use today?</h2>
             <p>
-              <!-- preview-build:start -->
-              You can use Studio and the sample tasks here today. The AI workspace is still in testing.
-              The engine source is not yet a public download. Here&rsquo;s what we&rsquo;re testing on our own machines.
-              <!-- preview-build:end -->
+              <!-- preview-invite:start -->
+              Open Studio or try the two examples here for free. The full AI workspace and phone app are still in testing.
+              <!-- preview-invite:end -->
             </p>
           </div>
-          <!-- engine-download -->
-          <div class="extension-grid">
-            <article class="extension-card">
-              <p class="extension-index">01 / Hardware</p>
-              <h3>Test an older graphics card.</h3>
-              <p>
-                Compare the same calculation on a graphics card and a CPU before loading a model.
-                A fast result only counts if it also gives the right answer.
-              </p>
+          <div class="access-grid">
+            <article>
+              <p class="access-type">Video editor</p>
+              <h3>Make a video on your device.</h3>
+              <p><a href="Lokai-Studio.html">Open Studio</a> to trim a clip, add captions or record your voice. Save a copy to use offline in Chrome or Edge. No paid feature tiers.</p>
+              <a class="text-link" download="Lokai-Studio.html" href="Lokai-Studio.html">Save Studio for offline use <span aria-hidden="true">&darr;</span></a>
             </article>
-            <article class="extension-card">
-              <p class="extension-index">02 / Models</p>
-              <h3>Make a model fit.</h3>
-              <p>
-                Try a different way to store weights or conversation history. Check whether the model
-                can still answer a follow-up accurately, then measure how much faster it runs.
-              </p>
-            </article>
-            <article class="extension-card">
-              <p class="extension-index">03 / Learning</p>
-              <h3>Test what helps.</h3>
-              <p>
-                Pick a task you often repeat. Compare the original answer with one that uses your
-                reference material. Keep examples aside to check whether the change helps on new work.
-              </p>
-            </article>
-            <article class="extension-card">
-              <p class="extension-index">04 / Community</p>
-              <h3>Help improve this site.</h3>
-              <p>
-                Found a confusing step or a layout problem? Suggest a change to
-                <a href="https://github.com/Lokai-io/lokai.io/pulls" rel="noreferrer">the website on GitHub</a>.
-                Use examples with invented data so personal files stay private.
-              </p>
+            <article>
+              <p class="access-type">Hands-on examples</p>
+              <h3>Take a tool for a spin.</h3>
+              <p>Clean up a list of chores or change a time in a <a href="#calls">sample call list</a>. These examples run in your browser without sending your notes to a model.</p>
+              <a class="text-link" href="#proof">Try the checklist <span aria-hidden="true">&rarr;</span></a>
             </article>
           </div>
-          <p class="extension-boundary">
-            A result belongs to the device, model and task tested. Passing an example does not add a
-            model to the app or change anyone else’s defaults. Check the license on your model pack too.
-          </p>
+        </div>
+      </section>
+
+      <section class="partner-section" id="behind-the-page" aria-labelledby="partner-title">
+        <div class="page-width partner-layout">
+          <div class="partner-copy">
+            <p class="section-label">Behind this website</p>
+            <h2 id="partner-title">We use it to build Lokai.</h2>
+            <p>On this site, a model running on our computer mixed up two tests in a draft.
+              We checked our records and explained the difference. When we reopened the project,
+              the model revised the file without having to read the whole conversation again.</p>
+          </div>
+          <figure class="partner-readback">
+            <figcaption>Inside one revision <span>Qwen 3.8 &middot; 27B &middot; Local GPU</span></figcaption>
+            <div class="partner-meter" aria-hidden="true"><span></span></div>
+            <dl class="partner-metrics">
+              <div><dt>Context reused</dt><dd>48,478</dd></div>
+              <div><dt>New input</dt><dd>2,492</dd></div>
+            </dl>
+            <p>In one step, Lokai reused most of what the model had already read. The short gold segment shows the new text.</p>
+            <details>
+              <summary>How fast was this step?</summary>
+              <p>In the final call of the first revision, the GPU processed 393 new input tokens per second and generated 830 tokens at 22.6 tokens per second. The full revision took just under six minutes, including project work and other model calls.</p>
+            </details>
+          </figure>
         </div>
       </section>
 
       <section id="services" class="section services-section" aria-labelledby="services-title">
         <div class="page-width">
           <div class="section-heading section-heading-wide">
-            <p class="section-label">Deployment services</p>
-            <h2 id="services-title">Your rules. Your machines. A test you can run yourself.</h2>
-            <p>
-              Everyone needs privacy and control. They aren&rsquo;t enterprise upgrades.
-              What a team pays for is getting the system to work with its own equipment, policies
-              and people, with someone accountable for the agreed result.
-            </p>
+            <p class="section-label">For teams</p>
+            <h2 id="services-title">Bring us one job that takes too long.</h2>
+            <p>We can help you try Lokai on your equipment and see if it saves your team time.
+              Here&rsquo;s how we&rsquo;d test it at a library.</p>
           </div>
           <div class="service-grid">
             <article class="service-card">
-              <p class="service-index">01 / Choose a real job</p>
-              <h3>Which rule applies today?</h3>
-              <p>Imagine a library where staff share a computer. A visitor wants to return a tool. Can the assistant find the current policy, ignore an old one and draft a reply?</p>
-              <p class="service-outcome"><strong>Check:</strong> Can a colleague open the cited lines and verify the answer?</p>
+              <p class="service-index">01 &nbsp; The job</p>
+              <h3>Find the right rule.</h3>
+              <p>Imagine a library that lends tools. A visitor asks about a return. Can Lokai find the current policy and draft a reply?</p>
             </article>
             <article class="service-card">
-              <p class="service-index">02 / Set the boundaries</p>
-              <h3>Who can act?</h3>
-              <p>Reading the returns policy is different from changing a patron&rsquo;s record. Decide which files can be read, what needs approval and what must stay off limits.</p>
-              <p class="service-outcome"><strong>Check:</strong> Does the record show the action and its permission? Did a declined change stay undone?</p>
+              <p class="service-index">02 &nbsp; The check</p>
+              <h3>Show where it came from.</h3>
+              <p>Can staff open the exact lines behind the answer? Can they check that the visitor&rsquo;s record stayed untouched?</p>
             </article>
             <article class="service-card">
-              <p class="service-index">03 / Make it repeatable</p>
-              <h3>What happens after an update?</h3>
-              <p>Fit the model and tools to the hardware. Compare the same job with and without a custom adapter. Count errors, review time and recovery after a restart.</p>
-              <p class="service-outcome"><strong>Check:</strong> Can your team repeat the test and return to the last working setup?</p>
+              <p class="service-index">03 &nbsp; The payoff</p>
+              <h3>Try the next ten.</h3>
+              <p>Give staff ten new questions. Count mistakes and time spent reviewing answers. Compare that with how you do it today.</p>
             </article>
           </div>
           <details class="pilot" id="pilot">
@@ -524,54 +527,14 @@ Call   Mom</textarea>
           </details>
           <div class="service-intake">
             <div>
-              <p class="section-label">Start a conversation</p>
-              <h3>What do you want to get done, and what needs to stay on your machines?</h3>
+              <p class="section-label">Custom setup</p>
+              <h3>What would you like to try?</h3>
             </div>
-            <a class="button button-primary" href="mailto:licensing@lokai.io?subject=Lokai%20deployment%20discovery">Discuss a deployment</a>
+            <a class="button button-primary" href="mailto:licensing@lokai.io?subject=Lokai%20deployment%20discovery">Email us about your project</a>
           </div>
           <p class="service-boundary">
-            We'll confirm hardware, model and data requirements before quoting a project.
-            Please use a non-confidential example for your first message.
+            Start with a made-up example, not private files. We&rsquo;ll agree on the work and price first.
           </p>
-        </div>
-      </section>
-
-      <section id="access" class="section access-section" aria-labelledby="access-title">
-        <div class="page-width">
-          <div class="section-heading section-heading-wide">
-            <p class="section-label">Get started</p>
-            <h2 id="access-title">Make your first cut.</h2>
-            <p>
-              <!-- preview-invite:start -->
-              Studio is the video editor from Lokai, ready to use on its own. Open a video,
-              add captions or narration, save your draft and export a movie. No sign-up or model required.
-              <!-- preview-invite:end -->
-            </p>
-          </div>
-          <div class="access-grid">
-            <article>
-              <p class="access-type">Video editor</p>
-              <h3>Keep working offline.</h3>
-              <p>
-                Open the saved page in a recent Chromium browser. Your clips stay on this device.
-                Save a draft to edit again or export the movie to share. No paid feature tiers.
-              </p>
-              <a class="text-link" download="Lokai-Studio.html" href="Lokai-Studio.html">Save Studio for offline use <span aria-hidden="true">&darr;</span></a>
-            </article>
-            <article>
-              <p class="access-type">AI workspace</p>
-              <h3>Try an example first.</h3>
-              <p>
-                Move one appointment on a sample list. Then see how the full workspace checks a
-                change and saves the result. The full desktop and phone apps are still in testing.
-              </p>
-              <a class="text-link" href="#proof">Try the sample task <span aria-hidden="true">&rarr;</span></a>
-            </article>
-          </div>
-          <div class="no-hidden-product">
-            <strong>Want help with a deployment?</strong>
-            <span>Write to <a href="mailto:licensing@lokai.io">licensing@lokai.io</a> with a short description. Leave out confidential files and personal records.</span>
-          </div>
         </div>
       </section>
 
@@ -580,7 +543,7 @@ Call   Mom</textarea>
           <p class="founder-mark" aria-hidden="true">L</p>
           <div>
             <p class="section-label">Origin</p>
-            <h2 id="founder-title">Built for the hardware people already own.</h2>
+            <h2 id="founder-title">Why we built Lokai.</h2>
             <p>
               Mohammad Teimoortagh Jr. started Lokai with a question: how much useful work can
               we do with a machine we already have? The project grew into a local workspace and
@@ -616,7 +579,7 @@ Call   Mom</textarea>
             </details>
             <details>
               <summary>Does Lokai include one required model?</summary>
-              <p>No. Models are optional packs selected for the task, hardware, and upstream license. Lokai can operate one model, compose multiple models, or route work to another trusted worker.</p>
+              <p>No. You can pick a model that fits your machine, or let Lokai choose from the ones you set up. Two models can work on different parts of the same job. Each model has its own terms.</p>
             </details>
             <details>
               <summary>Can I use a cloud model?</summary>
@@ -633,8 +596,8 @@ Call   Mom</textarea>
               <!-- preview-license:end -->
             </details>
             <details>
-              <summary>Do enterprise customers receive a stronger hidden version?</summary>
-              <p>No. Permissions, local records and customization matter at home too. For larger organizations we plan one agreement for a deployment, not a fee per user, device or conversation. Services can include integration, a recovery plan and agreed maintenance.</p>
+              <summary>What do larger teams pay for?</summary>
+              <p>We can help set up your machines, connect your tools and plan how to recover after a problem. We want people at home to have the same privacy and control. We plan one agreement per organization, not a fee per conversation.</p>
             </details>
             <details>
               <summary>Who would qualify for free use?</summary>
@@ -655,13 +618,13 @@ Call   Mom</textarea>
       <section class="final-cta" aria-labelledby="final-title">
         <div class="page-width final-cta-inner">
           <p class="section-label section-label-green">Start on your device</p>
-          <h2 id="final-title">What will you make?</h2>
+          <h2 id="final-title">What could you hand off?</h2>
           <p>
-            Open the editor and try a clip. You can save a draft and come back to it later.
+            Try the tool we built from a few lines of notes, or tell us about a job you repeat.
           </p>
           <div class="hero-actions">
-            <a class="button button-primary" href="Lokai-Studio.html">Open Studio</a>
-            <a class="text-link" href="mailto:licensing@lokai.io?subject=Lokai%20custom%20deployment">Discuss a custom deployment <span aria-hidden="true">&rarr;</span></a>
+            <a class="button button-primary" href="#proof">Try the checklist</a>
+            <a class="text-link" href="#services">Talk about your project <span aria-hidden="true">&rarr;</span></a>
           </div>
         </div>
       </section>
@@ -673,7 +636,7 @@ Call   Mom</textarea>
           <img src="assets/lokai-charms-sigil.svg" alt="" width="34" height="34" />
           <span>Lokai Sovereign</span>
         </div>
-        <p>Created and architected by Mohammad Teimoortagh Jr.<br />Developed through a human-directed, AI-assisted engineering process.</p>
+        <p>Created by Mohammad Teimoortagh Jr.<br />Built with help from AI, including Lokai itself.</p>
         <div class="footer-meta">
           <a href="mailto:licensing@lokai.io">licensing@lokai.io</a>
           <span>Copyright &copy; 2026 Lokai Sovereign LLC.</span>

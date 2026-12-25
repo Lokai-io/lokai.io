@@ -3,7 +3,8 @@ if (recipe) {
   const notes = recipe.querySelector("textarea");
   const count = recipe.querySelector('[role="status"]');
   const output = recipe.querySelector("pre");
-  const save = recipe.querySelector("a[download]");
+  const save = recipe.querySelector("a[download$='.json']");
+  const list = recipe.querySelector("a[download$='.txt']");
   const modes = recipe.querySelectorAll("input");
   const renderNotes = () => {
     const lines = notes.value.split(/\r?\n/).map(line => line.trim().replace(/\s+/gu, " ")).filter(Boolean);
@@ -18,6 +19,12 @@ if (recipe) {
       + (repeats ? " / " + repeats + (repeats === 1 ? " repeat removed" : " repeats removed") : "");
     output.textContent = distinct.map((line, i) => modes[1].checked ? (i + 1) + ". " + line
       : /^- \[[ xX]\] /.test(line) ? line : "- [ ] " + line).join("\n");
+    if (list) {
+      if (list.href) URL.revokeObjectURL(list.href);
+      list.hidden = !distinct.length;
+      if (list.hidden) list.removeAttribute("href");
+      else list.href = URL.createObjectURL(new Blob([output.textContent + "\n"], { type: "text/plain;charset=utf-8" }));
+    }
   };
   const changeVersion = () => {
     const steps = ["single_spaces", "skip_blank", "unique"];
@@ -74,6 +81,7 @@ if (header && menu && menuButton) {
   header.addEventListener("focusout", (event) => {
     if (event.relatedTarget && !header.contains(event.relatedTarget)) setMenu(false);
   });
+  matchMedia("(max-width: 720px)").addEventListener("change", () => setMenu(false));
   header.classList.add("menu-ready");
 }
 
@@ -240,7 +248,3 @@ window.addEventListener(
   () => header?.classList.toggle("is-scrolled", window.scrollY > 48),
   { passive: true },
 );
-
-window.addEventListener("resize", () => {
-  if (window.innerWidth > 720) setMenu(false);
-});
