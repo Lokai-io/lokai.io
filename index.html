@@ -19,7 +19,7 @@
     <title>Lokai | An AI partner you own</title>
     <link rel="icon" href="assets/lokai-charms-sigil.svg" type="image/svg+xml" />
     <link rel="manifest" href="site.webmanifest" />
-    <link rel="stylesheet" href="styles.css?v=partner-1" />
+    <link rel="stylesheet" href="styles.css?v=partner-2" />
     <script src="script.js?v=partner-1" defer></script>
   </head>
   <body>
@@ -177,25 +177,37 @@ Call   Mom</textarea>
         </div>
       </section>
 
-      <section class="section autonomy-section" aria-labelledby="choice-title">
+      <section id="warden" class="section autonomy-section" aria-labelledby="choice-title">
         <div class="page-width autonomy-layout">
           <div class="autonomy-copy">
             <p class="section-label">While the work is happening</p>
-            <h2 id="choice-title">What if the AI gets it wrong?</h2>
+            <h2 id="choice-title">What if the AI gets stuck?</h2>
             <p class="large-copy">
-              Lokai checks more than the final answer. A part called <strong>Warden</strong> watches
-              as the model runs. It can catch a model stuck repeating itself and stop the loop.
+              <strong>Warden</strong> watches the model while it works. It can stop a loop
+              before you get pages of the same sentence.
             </p>
-            <p class="control-footnote">If a tool says it saved a file, Lokai can check the file.
-              If the check fails, it can send the problem back for a fix. You can see
-              what ran and what changed. You can check the result yourself, too.</p>
+            <p class="control-footnote">Lokai also checks what tools actually did. If a file didn&rsquo;t save
+              as expected, it can ask the model to try a fix. You can see what ran and what changed.</p>
+            <details class="recovery-example">
+              <summary>We interrupted an answer. Lokai retried on its own.</summary>
+              <p>A van holds 10 crates. Three orders are ready: 6, 5 and 3 crates. How many crates are there, and how many need a second trip?</p>
+              <blockquote>&ldquo;14 crates in total, and 4 crates need a second trip.&rdquo;</blockquote>
+              <p>First, we asked normally. Then we deliberately made the first step of a new answer fail
+                a check. Lokai discarded that attempt, started fresh with the same model and saved
+                just one answer. It matched the first run.</p>
+              <dl>
+                <div><dt>Normal run</dt><dd>25.49 seconds</dd></div>
+                <div><dt>With retry</dt><dd>38.65 seconds</dd></div>
+              </dl>
+              <p>Qwen3 4B Q8 on a Windows mini PC, using its processor alone. This tested recovery
+                from an interruption, not whether the AI can spot its own math mistakes.</p>
+            </details>
           </div>
           <div class="engine-notes" aria-label="Inside the workspace">
             <details name="inside-lokai" open>
               <summary>How does it know what to use?</summary>
-              <p>Lokai&rsquo;s organizer, ASR, matches the job to models, tools and the computers you connect.
-                It can bring in the relevant lines from your notes as the work changes.
-                That gives the AI something specific to work from instead of guessing.</p>
+              <p>ASR puts together the setup for each job. It helps choose the model, the tools and how to run them on your devices.
+                As the job changes, it can bring the right lines from your project into the conversation. You don&rsquo;t have to paste everything in.</p>
             </details>
             <details name="inside-lokai">
               <summary>What if one model needs help?</summary>
@@ -380,7 +392,7 @@ Call   Mom</textarea>
               <p>The engine has parts you can swap. Developers can add a model or make a graphics card run faster without replacing the rest of Lokai.</p>
             </article>
           </div>
-          <details class="proof-devices">
+          <details id="device-tests" class="proof-devices">
             <summary>See tests on a mini PC, phone, older desktop and server</summary>
             <p>These are individual tests, not minimum requirements. Pick the device closest to yours.</p>
             <dl>
@@ -408,7 +420,7 @@ Call   Mom</textarea>
               </div>
             </dl>
           </details>
-          <details class="engineering">
+          <details id="engine-notes" class="engineering">
             <summary>For builders: how does the engine work?</summary>
             <p><strong>One engine, different machines.</strong> Models and devices share a common core.
               A module adds a new way to run a model, such as using a particular graphics card.
@@ -420,7 +432,7 @@ Call   Mom</textarea>
               tensors to fetch next and which calculations we can skip without hurting the answer?
               That&rsquo;s the goal of tensor-level sparsity. It isn&rsquo;t a default speedup.</p>
           </details>
-          <p class="extension-boundary">Want to contribute today? <a href="https://github.com/Lokai-io/lokai.io/pulls" rel="noreferrer">Suggest a website change on GitHub</a>. Keep your files and personal data out of public examples.</p>
+          <p class="extension-boundary">You can keep your own work private. Want to contribute today? <a href="https://github.com/Lokai-io/lokai.io/pulls" rel="noreferrer">Suggest a website change on GitHub</a>. Keep your files and personal data out of public examples.</p>
         </div>
       </section>
 
@@ -456,7 +468,7 @@ Call   Mom</textarea>
         <div class="page-width partner-layout">
           <div class="partner-copy">
             <p class="section-label">Behind this website</p>
-            <h2 id="partner-title">We use it to build Lokai.</h2>
+            <h2 id="partner-title">Lokai helped build this site.</h2>
             <p>On this site, a model running on our computer mixed up two tests in a draft.
               We checked our records and explained the difference. When we reopened the project,
               the model revised the file without having to read the whole conversation again.</p>
