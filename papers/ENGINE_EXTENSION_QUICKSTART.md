@@ -1,7 +1,7 @@
 # Engine Extension Quickstart
 
 Status: public modular-engine guide; reviewed execution-source closure selected.  
-Updated: 2026-12-20.
+Updated: 2026-12-26.
 
 This guide is the shortest supported path from a clean checkout to a model,
 backend, quantization, or whole-session runtime experiment. It describes the
@@ -130,6 +130,29 @@ and optional pointer-table fingerprints are specified in its `CMakeLists.txt`.
 Preserve the dependency's license notices and record its identity with the
 provider artifact. Building Rust modules alone does not qualify that provider
 or prove that an optimized runtime profile was selected.
+
+### Model-Specific Activation Data
+
+A custom payload schema name is not a complete model configuration. Inspect the
+module's `runtime_payload_contract`: it declares the required fields and the
+files that must match their hashes. Keep those architecture-specific values with
+the model module rather than adding model-name branches to the shared spine.
+The full workspace's `tools/build_native_model_candidate_binding.py` accepts
+`--runtime-payload-template` for this purpose. A template must match the selected
+model, pack, backend and module contract; its presence does not promote a build.
+Run the module against the resulting binding, not just an ABI inspection.
+
+Apply the selected runtime recipe before creating the native owner, and resolve
+deferred policies again when the actual prompt shape is known. A recipe can
+include shared-library settings such as `CUBLAS_WORKSPACE_CONFIG`, not only
+model-prefixed switches. Record the selected recipe and actual native state in
+your test evidence. Changing the binary requires fresh profile evidence; using
+the old settings in an explicit experiment is not inherited qualification.
+
+An authority failure can deliberately leave a native owner unusable. Release
+that owner before starting unrelated work. For a bounded answer that is still
+valid, keep the same owner and use the module's declared continuation contract.
+Do not confuse releasing and rebuilding context with retained-state reuse.
 
 ## Backend Provider Path
 
@@ -610,6 +633,15 @@ the input and composed registry hashes; it does not silently replace a newer
 canonical policy with an inherited recipe. Keep private recipe inputs outside
 public export. Test the installed catalog with the current source tests, and
 include every referenced qualification file in the selected artifact.
+
+Resolve deferred model/hardware policies before creating a persistent native
+session, using the verified binding and actual request geometry. Apply that same
+resolved policy plan during execution. Providers may capture device-state,
+fusion, or residency options at construction; setting them only for execution
+can select a path the session never initialized. Test both phases with the
+public resolver, including environment restoration, measured-map precedence,
+and rejected binding reselection. A correctly selected execution policy alone
+does not prove that the native owner was created with its required controls.
 
 For same-response continuation, distinguish new prompt tokens from the pending
 generated token. An exact continuation can process zero new prompt tokens while

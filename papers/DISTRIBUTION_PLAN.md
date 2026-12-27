@@ -1,6 +1,6 @@
 # Distribution And Pull Strategy
 
-## Status (2026-12-25)
+## Status (2026-12-26)
 
 This is the current public distribution contract for Lokai's source stack,
 compiled runtimes, and optional MLF model packs. Availability is derived from
@@ -40,7 +40,7 @@ licenses differ. Networking and linking devices are optional setup paths, not
 prerequisites for standalone use. A browser workspace bundle is separate from
 the held native Windows executable and from the on-device Android app.
 
-The complete [Windows app 2026.12.25.1](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-windows-2026.12.25.1)
+The complete [Windows app 2026.12.25.2](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-windows-2026.12.25.2)
 is publicly available, with signed release metadata and checksums. Its 105 MB
 archive was independently reproduced, installed and tested through native
 inference, governed work and a fresh-process restart. Anonymous downloads matched
@@ -71,9 +71,19 @@ used installation containing another person's keys and conversations.
 As of this edition, the complete Windows download is public. Linux native
 components have passed build and model-work tests, but a complete Linux app
 has not yet passed its installed-work and fresh-launch release checks. The
-Android app has been tested on a phone; its public signing and bundled speech
-distribution checks remain open. Neither is listed as a released installer.
+Android app has been tested on a phone. Its fresh public-signed build and bundled
+speech have passed artifact checks; the compatible phone upgrade and public
+delivery are being completed. Neither is listed as a released installer.
 Browser access from these devices is distinct from standalone local inference.
+
+The current Linux CUDA candidate includes its interpreter, core dependencies,
+NVIDIA user-space libraries and automatic local compiler-header setup. It still
+needs the machine's NVIDIA driver. Its Qwen4 matrix-kernel provider requires
+glibc 2.38 or newer and libstdc++ exporting GLIBCXX_3.4.31; the engine wheel's
+manylinux 2.34 tag alone does not describe the complete CUDA dependency set.
+Installation tests are running on Ubuntu 24.04.4 LTS with glibc 2.39. These
+requirements describe this compiled candidate, not a limit on other backends
+or on rebuilding the open engine for an older Linux distribution.
 
 Private networking is optional. WireGuard can connect approved devices across
 networks, but installing a tunnel is not itself permission to run tools or read
