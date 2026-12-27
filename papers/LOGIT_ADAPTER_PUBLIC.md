@@ -1,11 +1,63 @@
 # What we know about logit adapters
 
-Evidence review | 20 December 2026
+Evidence review | 20 December 2026. Access guide updated 27 December 2026.
 
 A logit adapter changes the scores a model assigns to possible next tokens.
 It is an optional adjustment at inference time, not a second model doing the
 task or a replacement for faster execution. A useful experiment starts with
 a specific task and a reversible way to run it with the adapter off and on.
+
+## What comes with Lokai
+
+The complete Linux app `2026.12.27.1` includes this paper, the Learning Lab,
+local capture and training-cache tools, and the binary-sidecar reader. The paper
+is also available at [lokai.io](https://lokai.io/papers/LOGIT_ADAPTER_PUBLIC.md).
+These are included capabilities, not a paid feature unlock.
+
+Open **Settings > Learning Lab**, choose a ready-to-run teacher, enter a prompt,
+and select **Run first row** to request a local capture. **Seal local plan** saves
+a study; it does not run the whole study or train an adapter. A capture and its
+files belong to that deployment, not to Lokai's publisher. They are not uploaded
+to us. Deliberate private/ephemeral conversations are not learning captures.
+
+The capture result reports its folder below `Lokai_Output/workflow_traces/`.
+When the selected runtime emits the corresponding evidence, that folder contains:
+
+| File | What it contains |
+| --- | --- |
+| `teacher_targets.jsonl` | Small control record: model and prompt identity, actual top-k width, eligibility and binary references. |
+| `teacher_targets.jsonl.topk.bin` and `.topk.index.jsonl` | Selected-token-aligned candidate token IDs and their scores. |
+| `teacher_targets.jsonl.prompt_ids.bin` | Prompt token IDs used to bind the example to its actual model input. |
+| `native_execution_trace.bin`, `.index.bin`, `.manifest.json` | Native execution records and their typed index, including top-k and tensor-touch records where supported. |
+
+**Top-k scores are not a full vocabulary-logit dump, probabilities, hidden
+reasoning, or the model's weights.** The result distinguishes the requested width
+from the emitted width. A top-2 capture is not silently promoted to top-64 training
+data. Tensor-touch records identify the source tensors observed by that runtime;
+their presence is not proof of a complete hardware instruction trace.
+
+You can ask a local agent to inspect these files with the included reader.
+For a manual Linux check, run the following from the installed workspace,
+replacing `TRACE_FOLDER` with the folder in your capture result. The bundled
+interpreter avoids requiring a separate Python installation:
+
+```sh
+../Python/bin/python3 -B tools/adapter_binary_sidecar.py --bin TRACE_FOLDER/native_execution_trace.bin --index TRACE_FOLDER/native_execution_trace.index.bin --manifest TRACE_FOLDER/native_execution_trace.manifest.json
+```
+
+The same module exposes `TopKSidecarReader`, `iter_native_topk_records` and
+`iter_native_tensor_touch_records` for local analysis and extension. The included
+`tools/build_training_cache_from_local_learning.py` checks the captured turn and
+binary identities before producing a trainer-compatible cache row.
+
+Capture, cache creation, adapter training and adapter activation are different
+steps. The current app is not a complete one-click teacher-to-student training
+pipeline. The historical maintainer training scripts and private training data
+are not all included in this app. Read the capture's eligibility and the selected
+runtime's support instead of assuming every model emits every record type.
+
+Binary is a storage format, not anonymization. Inspect a capture before sharing
+it: token IDs, prompts, outputs and execution records can reveal private work.
 
 ## What we checked
 
