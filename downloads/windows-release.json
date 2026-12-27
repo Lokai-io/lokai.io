@@ -5,6 +5,7 @@
   "runtime_backends": [
     "cpu"
   ],
+  "vision_models": [],
   "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-windows-2026.12.25.2",
   "source_commit": "9eab8dea7f3c525f8558b07cd795a6b460f9d90f",
   "bundle": {
