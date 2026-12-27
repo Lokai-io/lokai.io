@@ -24,8 +24,8 @@ declared size, SHA-256, provenance, and upstream license.
 ## Complete Workspace App
 
 An ordinary user should receive one complete, platform-specific bundle, not a
-source folder and instructions to install dependencies. The existing Windows
-offline bundler assembles the reviewed workspace, compatible compiled runtime,
+source folder and instructions to install dependencies. The platform-specific
+offline bundlers assemble the reviewed workspace, compatible compiled runtime,
 official embedded Python, locked core libraries, public knowledge and prebuilt
 search indexes. Extract the whole folder and open its launcher. Local knowledge
 does not require a model download or a configured private network.
@@ -40,19 +40,27 @@ licenses differ. Networking and linking devices are optional setup paths, not
 prerequisites for standalone use. A browser workspace bundle is separate from
 the held native Windows executable and from the on-device Android app.
 
-The complete [Windows app 2026.12.25.2](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-windows-2026.12.25.2)
-is publicly available, with signed release metadata and checksums. Its 105 MB
-archive was independently reproduced, installed and tested through native
-inference, governed work and a fresh-process restart. Anonymous downloads matched
-the approved bytes. The included Qwen3 4B Q8 CPU route has exact native-host and
-package admission for conversation, local knowledge, project reading and governed
-tool proposals. This does not authorize the model to approve its own actions.
+The [download page](https://lokai.io/#download) lists the published complete apps,
+their versions, included execution backends and signed checksums. Its
+[Windows](https://lokai.io/downloads/windows-release.json),
+[Linux](https://lokai.io/downloads/linux-release.json) and
+[Android](https://lokai.io/downloads/android-release.json) records are the current
+publication inventory. Read these records and the linked release notes instead
+of treating the age of this guide as a release-status check.
 
-This Windows bundle does not install the separate GPU-server or standalone Android
-routes. Engine measurements describe their named hardware and model configuration;
-they are not a promise that every PC runs this CPU model at server GPU speeds.
-Every additional package still needs its own installed-work and restart tests.
-Do not advertise a source download as the app.
+The Windows browser-workspace bundle includes the Qwen3 4B Q8 CPU route. The
+Linux CPU/CUDA bundle also includes the Qwen4 CUDA image companion. The standalone
+Android app runs its own local model and voice tools; it is not just a browser
+link to a server. Models do not gain permission to approve their own actions.
+Engine measurements describe their named hardware, representation and execution
+recipe, not a promise of the same speed on every device.
+
+Delivery checks exercise the installed features and fresh-launch continuity.
+Reuse evidence for exact unchanged components rather than repeating model
+downloads and inference campaigns for documentation or unrelated changes.
+Source-model context limits, tested engineering recipes and the packaged default
+are different facts; use the installed context receipt and release notes. Do not
+advertise a source archive as an app or an unshipped recipe as the default.
 
 ### What To Install On Each Device
 
@@ -68,21 +76,20 @@ will join a fabric. One deployment can use different processors and operating
 systems. Do not copy Windows native libraries onto Linux or Android, or copy a
 used installation containing another person's keys and conversations.
 
-As of this edition, the complete Windows download is public. Linux native
-components have passed build and model-work tests, but a complete Linux app
-has not yet passed its installed-work and fresh-launch release checks. The
-Android app has been tested on a phone. Its fresh public-signed build and bundled
-speech have passed artifact checks; the compatible phone upgrade and public
-delivery are being completed. Neither is listed as a released installer.
-Browser access from these devices is distinct from standalone local inference.
+Windows, Linux and Android have published complete-app downloads. Each operating
+system needs its own compatible package, not a collection of manually assembled
+dependencies. Browser access to another host's workspace remains distinct from
+standalone local inference. If an installer retrieves additional payloads, that
+is automatic work behind the same setup flow, with version and integrity checks;
+it is not a requirement for users to assemble the system across hosting sites.
 
-The current Linux CUDA candidate includes its interpreter, core dependencies,
+The Linux CPU/CUDA app includes its interpreter, core dependencies,
 NVIDIA user-space libraries and automatic local compiler-header setup. It still
 needs the machine's NVIDIA driver. Its Qwen4 matrix-kernel provider requires
 glibc 2.38 or newer and libstdc++ exporting GLIBCXX_3.4.31; the engine wheel's
 manylinux 2.34 tag alone does not describe the complete CUDA dependency set.
-Installation tests are running on Ubuntu 24.04.4 LTS with glibc 2.39. These
-requirements describe this compiled candidate, not a limit on other backends
+This compiled configuration was tested on Ubuntu 24.04.4 LTS with glibc 2.39. These
+requirements describe the named CUDA configuration, not a limit on other backends
 or on rebuilding the open engine for an older Linux distribution.
 
 Private networking is optional. WireGuard can connect approved devices across
@@ -112,9 +119,10 @@ This list describes this build, not live availability or a release announcement.
 | Prism Bonsai 27B Q1_0 G128 | `prism_bonsai_27b_q1_0_g128` | 3.83 GB |
 | Qwen3.6 27B Dense Q4_K | `qwen3_6_27b_q4_k_pure` | 15.18 GB |
 | Qwen3.8 27B Dense Q4_K | `qwen3_8_27b_q4_k_pure` | 15.18 GB |
+| Qwen4 35B A3B mixed Q4 | `qwen4_35b_a3b_native_q4_source_v1` | 64.60 GB |
 
 **Which processor will run it?** A model name alone cannot tell you.
-For example, this Qwen3 4B Q8 route uses the CPU. The reviewed product route can
+For example, the bundled Qwen3 4B Q8 profile uses the CPU. The reviewed product route can
 be selected through Auto without candidate opt-in; proposed actions still pass
 through the controller's authority and verification checks. Separate GPU
 experiments with Qwen3 4B do not turn this download into a supported GPU route.
