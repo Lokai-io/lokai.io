@@ -14,6 +14,14 @@ local capture and training-cache tools, and the binary-sidecar reader. The paper
 is also available at [lokai.io](https://lokai.io/papers/LOGIT_ADAPTER_PUBLIC.md).
 These are included capabilities, not a paid feature unlock.
 
+**Known issue in Linux app `2026.12.27.1`:** Qwen4's Learning Lab capture does
+not finish successfully. The installed-workflow audit found model-selection,
+trace-file collection and top-k format mismatches. Corrections are being tested;
+the paper and readers being included does not mean that button has passed.
+The engine's source update is described in
+[Qwen4 binary trace update](https://github.com/Lokai-io/lokai-engine/blob/main/updates/QWEN4_TRACE_BINARY_UPDATE.md).
+This does not affect the separately tested normal project/chat workflow.
+
 Open **Settings > Learning Lab**, choose a ready-to-run teacher, enter a prompt,
 and select **Run first row** to request a local capture. **Seal local plan** saves
 a study; it does not run the whole study or train an adapter. A capture and its
@@ -29,6 +37,13 @@ When the selected runtime emits the corresponding evidence, that folder contains
 | `teacher_targets.jsonl.topk.bin` and `.topk.index.jsonl` | Selected-token-aligned candidate token IDs and their scores. |
 | `teacher_targets.jsonl.prompt_ids.bin` | Prompt token IDs used to bind the example to its actual model input. |
 | `native_execution_trace.bin`, `.index.bin`, `.manifest.json` | Native execution records and their typed index, including top-k and tensor-touch records where supported. |
+
+Some native modules return separate binary files for each trace type instead of
+putting every type in the aggregate file. Those files are under
+`native_execution_trace.sidecars/`. The capture result's `native_sources` list
+names the exact binary, index and manifest files, with verified identities. Use
+those references with the same reader; the aggregate alone is not necessarily
+the full inventory. The collector does not need to turn the payloads into JSON.
 
 **Top-k scores are not a full vocabulary-logit dump, probabilities, hidden
 reasoning, or the model's weights.** The result distinguishes the requested width
