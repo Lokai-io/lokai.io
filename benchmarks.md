@@ -41,6 +41,57 @@ context tokens, not an instrumented benchmark. It is labeled accordingly.
 
 ## Hardware and scope
 
+### Dense Qwen 27B: Historical Work And Later Replay
+
+The 660.134 and 719.91 tok/s rows remain valid historical measurements, not
+the highest possible prefill speed. Both are from December 8 and use Q4_K
+weights with BF16 primary KV on the 24 GB RTX 3090. The first aggregates four
+tool-work calls (1,632 output tokens, 106.626 s whole task); the second is a
+standalone 30,720-token submission, with 30,719 prefilled rows and the last
+input held for continuation. Its 26.62 steps/s is sustained restored decode
+over a 1,390-token answer to EOS. It is not a 129-token decode test.
+
+The same day's private installed UI timing extract records 8,404 submitted
+prompt rows, zero KV reuse, 7.757429 s prompt phase (1,083.349 tok/s), and
+2,616 generated tokens at 32.489 tok/s. It used the installed 32K BF16 route.
+This was a user question, not the later synthetic extraction fixture. KV-cold
+does not imply cold model weights or cold filesystem cache. The timing extract
+exports neither the question nor the answer or reasoning.
+
+On December 25, a separate native candidate replayed synthetic job-code
+extraction with Q4_K / BF16 KV, no MTP, on the same server's RTX 3090:
+
+| Submitted Input | First Request Read / Write | Same-Process Repeat Read / Write | Output Tokens Per Request |
+| --- | --- | --- | ---: |
+| 8,192 | 1,111.89 tok/s / 33.34 steps/s | 1,133.26 tok/s / 33.20 steps/s | 129 |
+| 30,720 | 995.50 tok/s / 26.95 steps/s | 991.73 tok/s / 26.81 steps/s | 129 |
+
+Both requests at each size reached accepted EOS and matched their historical
+output-token control exactly. The table displays the first request; the repeat
+is included in its details and JSON, not silently selected as a best run.
+Activation is outside these native phase times. This candidate is explicitly
+**measured, not admitted**. Its matrix also contains a failed 61,440-token
+attempt. These are not claims of an installed public dense profile, a sustained
+decode improvement, a controlled speedup over the older harness, or a hardware
+ceiling. No new model execution was performed for this website audit.
+
+Public evidence identities (SHA-256; private receipts are not bundled):
+
+- Historical product executed-call extract: `95aec19055cd6beec254cc193309e066381a0c5f835b5a2fddd8a77d32189707`.
+- Historical standalone BF16 run: `8b57180940f3c891a4eabb72a34039219583bc9d2dbce6a5ae1d08588a8be973`.
+- Installed UI timing extract: `a3ff1f0524a41e7d747f1706d759b727a953eeb3bec4fa693568fb1ae4a1d3a5`; original turn receipt: `20fcfbf8e6b39d06c568dd4830b4cabcd74dd31cb4be80998fd85d9575798761`.
+- Native replay matrix: `58862244affb20e2819c31240a41ab0d187ff5493d99e506d6f3224cde9aabd3`.
+- 8,192-token replay: `bc0c2d52a4c181c26e70f8b3aa450eeda7d53e5dfa7b93d7b57bc5822e876fc8`.
+- 30,720-token replay: `0dc5dad27e631864a24383ffa34fea81eec70671312187b0e8e7ff282ae07b88`.
+- Candidate model module: `e6c9e398f98b3076f78047c6fc6d495c303b290d4398a132b9fc6646de36838a`; CUDA component: `4521efd810bff8d880da27cbe5c8dd1069316cb4e594781edd400e049e5ac9ec`.
+
+The audit did not locate a matched dense-Qwen 27B receipt establishing about
+1,600 tok/s. A result at that speed needs the original timing receipt, exact
+model/module/component identities, input and reused-row counts, precision,
+hardware, completion status and workload before becoming another public row.
+Bonsai's 1,596 tok/s and Qwen4's faster MoE results are different models and
+cannot substantiate a dense-Qwen claim.
+
 ### Qwen4 Million-Token Session
 
 Qwen4 35B A3B with the native mixed-precision source-derived pack reached

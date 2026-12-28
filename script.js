@@ -12,6 +12,40 @@ document.addEventListener("keydown", event => {
 });
 narrowNavigation.addEventListener("change", event => { if (navigation) navigation.open = !event.matches; });
 
+const downloadChooser = document.querySelector("[data-download-chooser]");
+const platformSelect = downloadChooser?.querySelector("#download-platform");
+if (platformSelect) {
+  const panels = [...downloadChooser.querySelectorAll("[data-download-platform]")];
+  const field = downloadChooser.querySelector("[data-platform-field]");
+  const status = downloadChooser.querySelector(".download-selection");
+  const slot = downloadChooser.querySelector("[data-primary-download-slot]");
+  // Move the actual release link beside the selector; do not duplicate download targets.
+  const downloads = panels.map(panel => {
+    const actions = panel.querySelector(".actions");
+    const position = document.createComment("Platform download position");
+    actions.before(position);
+    return { panel, actions, position };
+  });
+  const showPlatform = () => {
+    if (!panels.some(panel => panel.dataset.downloadPlatform === platformSelect.value)) {
+      platformSelect.selectedIndex = 0;
+    }
+    for (const { panel, actions, position } of downloads) {
+      panel.hidden = panel.dataset.downloadPlatform !== platformSelect.value;
+      if (panel.hidden) position.after(actions);
+      else slot.append(actions);
+    }
+    status.textContent = "Showing the complete app for " + platformSelect.selectedOptions[0].textContent + ".";
+  };
+  showPlatform();
+  field.hidden = false;
+  slot.hidden = false;
+  status.hidden = false;
+  platformSelect.addEventListener("change", showPlatform);
+  // Browsers can restore a select value when returning from a download page.
+  window.addEventListener("pageshow", showPlatform);
+}
+
 const filters = document.querySelector(".filters");
 const rows = [...document.querySelectorAll("tr[data-hardware]")];
 const count = document.querySelector(".perf-count");
