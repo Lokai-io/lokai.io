@@ -9,16 +9,22 @@ a specific task and a reversible way to run it with the adapter off and on.
 
 ## What comes with Lokai
 
-The complete Linux app `2026.12.27.1` includes this paper, the Learning Lab,
+The complete Linux app `2026.12.27.2` includes the Learning Lab,
 local capture and training-cache tools, and the binary-sidecar reader. The paper
 is also available at [lokai.io](https://lokai.io/papers/LOGIT_ADAPTER_PUBLIC.md).
-These are included capabilities, not a paid feature unlock.
+These are included capabilities, not a paid feature unlock. Bundled papers are
+versioned with their app; this online access guide records the newer installed
+results without rewriting an older signed download.
 
-**Known issue in Linux app `2026.12.27.1`:** Qwen4's Learning Lab capture does
-not finish successfully. The installed-workflow audit found model-selection,
-trace-file collection and top-k format mismatches. Corrections are being tested;
-the paper and readers being included does not mean that button has passed.
-The engine's source update is described in
+**Fixed in Linux app `2026.12.27.2`:** the installed Qwen4 Learning Lab button
+completed a 398-token capture with top-64 scores, exact prompt IDs, verified
+native binary traces and execution lineage. That same installed capture passed
+the binary teacher-cache conversion. No adapter was trained or promoted by this
+check. Earlier app `2026.12.27.1` had model-selection, trace-file collection and
+top-k format mismatches; its capture did not pass. The fix also carries the
+current performance proof into the package so that the fast execution policy
+can be selected rather than falling back to host validation.
+The corresponding engine source update is described in
 [Qwen4 binary trace update](https://github.com/Lokai-io/lokai-engine/blob/main/updates/QWEN4_TRACE_BINARY_UPDATE.md).
 This does not affect the separately tested normal project/chat workflow.
 
