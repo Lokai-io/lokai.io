@@ -110,6 +110,12 @@ cannot substantiate a dense-Qwen claim.
 
 ### Qwen4 Million-Token Session
 
+**Available in the [Linux app](https://lokai.io/#download).** Choose Qwen4 35B
+A3B in Local models on a compatible NVIDIA system. The window holds 1,048,576
+positions for text, images and the reply. With an image, 4,096 positions are
+reserved for the answer. This is a capacity figure; the runs below measure
+specific text workloads, not image throughput.
+
 Qwen4 35B A3B with the native mixed-precision source-derived pack reached
 1,008,611 retained rows on the RTX 3090. These records come from a source-assisted
 synthetic task with 43,900 orders, not unaided recall or a single cold million-token
@@ -144,9 +150,8 @@ seconds. That is not another cold million-token read.
 
 This establishes physical context pressure and source-assisted retained-state
 correction, not unaided million-token recall or a general reasoning score. The
-qualification snapshot explicitly does not grant installed-profile or product
-activation. A pending or later app release needs its own installed acceptance
-and actual publication receipt; this performance row does not mark it published.
+public [Linux release](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2026.12.28.3)
+ships the large window. The timings here come from the native benchmark.
 No new model execution was performed for the website update. The older 498,102
 input row at 2,759.1 tok/s is retained unchanged: a different module/workload/input
 shape must not be silently replaced or treated as a controlled speed comparison.
