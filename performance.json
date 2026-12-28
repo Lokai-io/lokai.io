@@ -189,6 +189,21 @@
       "evidence": "4996ce7b993f61edfa56a2432a601fccf068ff188f8e09451e68dc66797c3b7c"
     },
     {
+      "id": "flash-dispatch-247k",
+      "model": "Qwen 3.8 Flash Next",
+      "precision": "Lokai native mixed precision",
+      "hardware": "RTX 3090 · 24 GB",
+      "group": "server",
+      "backend": "CUDA",
+      "input": "247,486",
+      "prefill": 1234.777,
+      "decode": 41.865,
+      "scope": "Server test, not bundled",
+      "note": "Found the three Saturday deliveries in 15,300 orders and calculated the second load correctly. No prompt reuse. 112 generated tokens, 111 timed steps. Private Flash Next profile, not the Qwen4 download.",
+      "evidence_kind": "installed_product_mission_receipt_sha256",
+      "evidence": "465c625434b672f9becd32cade2291bc5046df2e0ba7b76c6a2d24bfa7e62a6c"
+    },
+    {
       "id": "dense-work",
       "model": "Qwen 3.8 27B",
       "precision": "Q4_K · BF16 KV",

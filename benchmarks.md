@@ -33,6 +33,13 @@ Flash Next used the native mixed-precision source-derived pack. The 32,768-input
 warm request generated 1,261 tokens. The model binary is identified in the JSON.
 Do not compare this warm run with a cold setup time.
 
+The 247,486-token Flash Next row is a separate test in the installed private
+workspace, not a model included in the desktop downloads. The request used no
+prior context. The model found orders 108, 7,591 and 15,218 in a 15,300-order
+manifest. It correctly reported 19 boxes total and 7 left after the first trip.
+Reading the prompt took 200.43 seconds and 111 timed decode steps took 2.65
+seconds. Faster generation alone does not shorten that initial read.
+
 The Xeon row uses a real Qwen3 4B Q8 conversation from exported source on one
 24-core CPU socket and its local memory. The N100 Q4 row uses three threads.
 These both completed the record-extraction task and a retained correction;
