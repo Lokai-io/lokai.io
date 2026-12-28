@@ -1,45 +1,45 @@
 {
-  "schema": "lokai.public-android-download.v1",
-  "platform_id": "android_arm64",
-  "version": "2026.12.26.5",
-  "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-android-2026.12.26.5",
-  "certificate_sha256": "66df044eafedda6e214366c3ed8449be49c6d07872839afb3a4248a87df384dd",
-  "bundle": {
-    "name": "Lokai-Android-arm64-2026.12.26.5.apk",
-    "sha256": "a6cbe5f14746cd13b9af5199534e97cd755f26f37ec8020e4a2b2440fc07c6ea",
-    "bytes": 823294577,
-    "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.26.5/Lokai-Android-arm64-2026.12.26.5.apk"
-  },
   "assets": [
     {
+      "bytes": 823294577,
       "name": "Lokai-Android-arm64-2026.12.26.5.apk",
       "sha256": "a6cbe5f14746cd13b9af5199534e97cd755f26f37ec8020e4a2b2440fc07c6ea",
-      "bytes": 823294577,
       "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.26.5/Lokai-Android-arm64-2026.12.26.5.apk"
     },
     {
+      "bytes": 799,
       "name": "android-build.json",
       "sha256": "cd2499f0e1695b64df6f82ad544368a51aea927703d0e37e89e7036622b33fbb",
-      "bytes": 799,
       "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.26.5/android-build.json"
     },
     {
+      "bytes": 1281,
       "name": "artifact-audit.json",
       "sha256": "83ebde28bb36848898e95f18b63090cd5a1dbd7653a3bf530aba0a5c4c631658",
-      "bytes": 1281,
       "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.26.5/artifact-audit.json"
     },
     {
+      "bytes": 431069,
       "name": "Lokai-Android-App-Source.zip",
       "sha256": "17b6ca64953b0ecaf9ff88bda4554923d17f832448a5dbae37662fca5a4e7bea",
-      "bytes": 431069,
       "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.26.5/Lokai-Android-App-Source.zip"
     },
     {
+      "bytes": 373,
       "name": "SHA256SUMS.txt",
       "sha256": "720082986724d563576387ff4dd4364905cba945aba63bca56cff4fbc48032dd",
-      "bytes": 373,
       "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.26.5/SHA256SUMS.txt"
     }
-  ]
+  ],
+  "bundle": {
+    "bytes": 823294577,
+    "name": "Lokai-Android-arm64-2026.12.26.5.apk",
+    "sha256": "a6cbe5f14746cd13b9af5199534e97cd755f26f37ec8020e4a2b2440fc07c6ea",
+    "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.26.5/Lokai-Android-arm64-2026.12.26.5.apk"
+  },
+  "certificate_sha256": "66df044eafedda6e214366c3ed8449be49c6d07872839afb3a4248a87df384dd",
+  "platform_id": "android_arm64",
+  "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-android-2026.12.26.5",
+  "schema": "lokai.public-android-download.v1",
+  "version": "2026.12.26.5"
 }

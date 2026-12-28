@@ -9,6 +9,15 @@ Read = input tokens / native prefill phase time.
 Write = timed generation steps / native decode phase time.
 Neither includes installation, activation, network, tools, review or the full request wall.
 Rates can include model thinking tokens, not only visible answer text.
+For the documented no-MTP native rows, each timed decode step generates one
+token, so steps/s and generated tokens/s are equivalent for that timed phase.
+They are not visible words/s; first-token/setup timing can be outside that phase.
+The owner-reported phone readout is not retroactively given this instrumentation.
+
+Qwen4's 35B A3B label means about 35 billion total parameters with about 3 billion
+active per token in its mixture-of-experts architecture. It is not a dense 35B
+model. Input cells show new input concisely; context-state details distinguish
+appended input, reused rows and retained session size.
 
 Tool-work rows for Qwen4 aggregate native work in a completed engineering turn.
 For example, the 55,028 input tokens were processed over 22 calls with retained
@@ -109,6 +118,37 @@ tokens. Later action-scope changes re-grounded a smaller working context. This
 was a private server route and does not extend the Windows CPU app's admitted
 capacity. The recorded report SHA-256 is
 `5ccbe1b077385dd546a838e441a8ce5f671e4ab6195978e4132e2a8cb278156e`.
+
+### Current-Module Million-Row Native Pressure
+
+The later public native qualification uses the current `dfad20df` Qwen4 module,
+the same public mixed-Q4 source pack, unchanged precision and no MTP. On the RTX
+3090 24 GB it processed **1,000,000 cold input rows** in 657.341090 seconds of
+native prefill (**1,521.28 tok/s**) and generated 135 tokens in 2.437019 native
+decode seconds (**55.40 steps/s**). Whole-turn wall was **690.853327 seconds**,
+not the sum of just the two displayed native phases.
+
+The workload is a repeated synthetic equipment log with supplied delivery
+excerpts, followed by a retained correction. The correction reused 1,000,134
+rows, appended 47 and generated another 135 tokens in 2.065287 native decode
+seconds (**65.37 steps/s**), ending at 1,000,316 retained rows. Its prompt phase
+took 4.325331 seconds for the small append; whole correction wall was 6.440911
+seconds. That is not another cold million-token read.
+
+This establishes physical context pressure and source-assisted retained-state
+correction, not unaided million-token recall or a general reasoning score. The
+qualification snapshot explicitly does not grant installed-profile or product
+activation. A pending or later app release needs its own installed acceptance
+and actual publication receipt; this performance row does not mark it published.
+No new model execution was performed for the website update. The older 498,102
+input row at 2,759.1 tok/s is retained unchanged: a different module/workload/input
+shape must not be silently replaced or treated as a controlled speed comparison.
+
+The public qualification SHA-256 is
+`f9675da34caa2336495c4666fb737aaaa7ab34470ee0e69e0fbf3221309d2cc7`;
+its recorded measurement SHA-256 is
+`45d3d5d45a433aa30936e29364af089852be18b7da03f53ab251e4386356319a`.
+Full module, source-pack and environment identities accompany the JSON row.
 
 ### Devices
 

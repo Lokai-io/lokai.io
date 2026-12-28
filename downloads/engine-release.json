@@ -1,0 +1,20 @@
+{
+  "assets": [
+    {
+      "bytes": 3121997,
+      "name": "Lokai-Engine.zip",
+      "sha256": "27e4f0c00d7a6eeb62342867078b894ca7bfd6507bfa10d80fc4ac64f7928d9a",
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/engine-2026.12.27.3/Lokai-Engine.zip"
+    },
+    {
+      "bytes": 83,
+      "name": "Lokai-Engine.zip.sha256",
+      "sha256": "31aa9b4a52a4fbe5ff3f8763c80354613b452c5be5a5f9639861a5f597ed06a0",
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/engine-2026.12.27.3/Lokai-Engine.zip.sha256"
+    }
+  ],
+  "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/engine-2026.12.27.3",
+  "schema": "lokai.public-engine-publication.v1",
+  "scope": "source_only",
+  "source_commit": "09d29be75c81d545604467123d5001963f636dbe"
+}

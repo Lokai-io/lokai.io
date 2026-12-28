@@ -26,6 +26,13 @@ if (platformSelect) {
     actions.before(position);
     return { panel, actions, position };
   });
+  const browserPlatform = navigator.userAgentData?.platform || navigator.platform || "";
+  const suggestedPlatform = /Android/i.test(navigator.userAgent) ? "android_arm64"
+    : /Win/i.test(browserPlatform) ? "windows_x86_64"
+    : /Linux/i.test(browserPlatform) ? "linux_x86_64" : null;
+  if (panels.some(panel => panel.dataset.downloadPlatform === suggestedPlatform)) {
+    platformSelect.value = suggestedPlatform;
+  }
   const showPlatform = () => {
     if (!panels.some(panel => panel.dataset.downloadPlatform === platformSelect.value)) {
       platformSelect.selectedIndex = 0;
@@ -35,7 +42,9 @@ if (platformSelect) {
       if (panel.hidden) position.after(actions);
       else slot.append(actions);
     }
-    status.textContent = "Showing the complete app for " + platformSelect.selectedOptions[0].textContent + ".";
+    status.textContent = platformSelect.value === "offline_fabric_kit"
+      ? "Showing the optional offline kit with separate Windows, Linux and Android apps."
+      : "Showing the complete app for " + platformSelect.selectedOptions[0].textContent + ".";
   };
   showPlatform();
   field.hidden = false;

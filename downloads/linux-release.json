@@ -1,47 +1,61 @@
 {
-  "schema": "lokai.public-linux-download.v1",
-  "version": "2026.12.27.2",
+  "assets": [
+    {
+      "bytes": 2301606991,
+      "name": "Lokai-Linux-x86_64-2026.12.27.3.zip",
+      "sha256": "935a0c4d62364d1d7d42c72f9ab6fd17089ea814e89cbc4172f3f8322df058e4",
+      "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/c077fe5e7e56d9b73c837ab18600fb299a41921a/apps/linux/2026.12.27.3/Lokai-Linux-x86_64-2026.12.27.3.zip"
+    },
+    {
+      "bytes": 635,
+      "name": "release_manifest_2026.12.27.3_20261227_204932.signed.json",
+      "sha256": "5a6c17f4f15d3d7ffb1e9f4281318c03ab9c3b8ba471c9933ae9350d665f7d08",
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.27.3/release_manifest_2026.12.27.3_20261227_204932.signed.json"
+    },
+    {
+      "bytes": 113,
+      "name": "release_signing_public_725b581025ee9ece.pem",
+      "sha256": "1452ef3e3665d13b19dcc62fb80dddcada24ff97fa0d3aaa0f5687ee360fc5cc",
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.27.3/release_signing_public_725b581025ee9ece.pem"
+    },
+    {
+      "bytes": 336,
+      "name": "SHA256SUMS.txt",
+      "sha256": "a0cebd9c3de982c1282a9795a6258365bbe3194ad9de478882973105c3e7ac83",
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.27.3/SHA256SUMS.txt"
+    }
+  ],
+  "bundle": {
+    "bytes": 2301606991,
+    "name": "Lokai-Linux-x86_64-2026.12.27.3.zip",
+    "sha256": "935a0c4d62364d1d7d42c72f9ab6fd17089ea814e89cbc4172f3f8322df058e4",
+    "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/c077fe5e7e56d9b73c837ab18600fb299a41921a/apps/linux/2026.12.27.3/Lokai-Linux-x86_64-2026.12.27.3.zip"
+  },
   "platform_id": "linux_x86_64",
+  "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2026.12.27.3",
+  "runtime": "CPU / NVIDIA CUDA",
   "runtime_backends": [
     "cpu",
     "cuda"
   ],
-  "vision_models": [
-    "qwen4_35b_a3b_native_q4_source_v1"
-  ],
-  "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2026.12.27.2",
-  "source_commit": "98ff1faeade42b27f624791010a79f9b0e522cb1",
-  "bundle": {
-    "name": "Lokai-Linux-x86_64-2026.12.27.2.zip",
-    "sha256": "432765c0b8ed98696fa8ad291c653eac2012e55d026d72426d205b6f05e096d9",
-    "bytes": 2301581674,
-    "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/a95b8c9087323f8fc507d82400afa5482dc751a0/apps/linux/2026.12.27.2/Lokai-Linux-x86_64-2026.12.27.2.zip"
-  },
-  "assets": [
+  "runtime_models": [
     {
-      "name": "Lokai-Linux-x86_64-2026.12.27.2.zip",
-      "sha256": "432765c0b8ed98696fa8ad291c653eac2012e55d026d72426d205b6f05e096d9",
-      "bytes": 2301581674,
-      "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/a95b8c9087323f8fc507d82400afa5482dc751a0/apps/linux/2026.12.27.2/Lokai-Linux-x86_64-2026.12.27.2.zip"
+      "backend_id": "cpu",
+      "maximum_context_rows": 8192,
+      "maximum_prompt_rows": 7168,
+      "model_id": "qwen3_4b_instruct_2507_q8"
     },
     {
-      "name": "release_manifest_2026.12.27.2_20261227_162318.signed.json",
-      "sha256": "954a3ca8c26a6c9c4ce8ae24b3188180fdc1c2729006486c340c4ffc5eddc93d",
-      "bytes": 635,
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.27.2/release_manifest_2026.12.27.2_20261227_162318.signed.json"
-    },
-    {
-      "name": "release_signing_public_725b581025ee9ece.pem",
-      "sha256": "1452ef3e3665d13b19dcc62fb80dddcada24ff97fa0d3aaa0f5687ee360fc5cc",
-      "bytes": 113,
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.27.2/release_signing_public_725b581025ee9ece.pem"
-    },
-    {
-      "name": "SHA256SUMS.txt",
-      "sha256": "0530e4009be301e422e31b2ca639e846b29c5a0b14cc9e1e50061e48cfbab2c8",
-      "bytes": 336,
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.27.2/SHA256SUMS.txt"
+      "backend_id": "cuda",
+      "maximum_context_rows": 1048576,
+      "maximum_prompt_rows": 1048575,
+      "model_id": "qwen4_35b_a3b_native_q4_source_v1"
     }
   ],
-  "runtime": "CPU / NVIDIA CUDA"
+  "schema": "lokai.public-linux-download.v1",
+  "source_commit": "09d29be75c81d545604467123d5001963f636dbe",
+  "version": "2026.12.27.3",
+  "vision_models": [
+    "qwen4_35b_a3b_native_q4_source_v1"
+  ]
 }
