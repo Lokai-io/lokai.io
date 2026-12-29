@@ -3,71 +3,71 @@
     {
       "bytes": 6113,
       "name": "kit.json",
-      "sha256": "6d8afb83b5bc3b6c607425e591a04edec87022515c2c32c46944b6e266fa1404",
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-fabric-2026.12.29.1/kit.json"
+      "sha256": "82ce81b067e8905276e718755fb60f02ac762bd99fe638d0dc625b2f4b8f9fc6",
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-fabric-2026.12.29.2/kit.json"
     },
     {
       "bytes": 666,
-      "name": "Lokai-Fabric-2026.12.29.1.signed.json",
-      "sha256": "412fc044b5b41e84bd00f117cb5fa09d9d5e59544b86683bc86931a053d67c4f",
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-fabric-2026.12.29.1/Lokai-Fabric-2026.12.29.1.signed.json"
+      "name": "Lokai-Fabric-2026.12.29.2.signed.json",
+      "sha256": "b6a288fcea548d91c678abe45a06412b0279731cec641cd683dd08819c5619e1",
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-fabric-2026.12.29.2/Lokai-Fabric-2026.12.29.2.signed.json"
     },
     {
       "bytes": 113,
       "name": "release_signing_public_725b581025ee9ece.pem",
       "sha256": "1452ef3e3665d13b19dcc62fb80dddcada24ff97fa0d3aaa0f5687ee360fc5cc",
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-fabric-2026.12.29.1/release_signing_public_725b581025ee9ece.pem"
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-fabric-2026.12.29.2/release_signing_public_725b581025ee9ece.pem"
     },
     {
       "bytes": 385,
       "name": "SHA256SUMS.txt",
-      "sha256": "bc530adfd9826fc61c13ad87d8666699f90b0b7754d4fda249ba49b044919b25",
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-fabric-2026.12.29.1/SHA256SUMS.txt"
+      "sha256": "db345487bd69601b3fd91a7153f2d2359e959238b0abab32bb433f49de9fb946",
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-fabric-2026.12.29.2/SHA256SUMS.txt"
     }
   ],
   "bundle": {
-    "bytes": 3237901762,
-    "name": "Lokai-Fabric-2026.12.29.1.zip",
-    "sha256": "e65011fa9cc3b7ce667a2f364187fab88b62a924f5d80054f5a55380daad6aef",
-    "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/9a2d9a18f043f2b2e67e18a28673037585c7b578/apps/fabric/2026.12.29.1/Lokai-Fabric-2026.12.29.1.zip"
+    "bytes": 3237903661,
+    "name": "Lokai-Fabric-2026.12.29.2.zip",
+    "sha256": "aa5c6df38e7cd36da6bfb71d5ae918ea639b89ee676c4fd9edc9cc539af9a77a",
+    "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/f33f89c845f4119df92b9eabb3edd64f57b81140/apps/fabric/2026.12.29.2/Lokai-Fabric-2026.12.29.2.zip"
   },
-  "kit_manifest_sha256": "6d8afb83b5bc3b6c607425e591a04edec87022515c2c32c46944b6e266fa1404",
+  "kit_manifest_sha256": "82ce81b067e8905276e718755fb60f02ac762bd99fe638d0dc625b2f4b8f9fc6",
   "platforms": [
     {
       "assets": [
         {
-          "bytes": 106961155,
-          "name": "Lokai-Windows-x64-2026.12.29.1.zip",
-          "sha256": "77b82564dcf7cd1964e2d1fce4ed466d1b928dd4a93c37eb1cc63aca4d69ea1f",
-          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.29.1/Lokai-Windows-x64-2026.12.29.1.zip"
+          "bytes": 106962257,
+          "name": "Lokai-Windows-x64-2026.12.29.2.zip",
+          "sha256": "7571c82e89f07590e06d885dc8a71ba61e5efb7d4f0c39c6297bfd1058305999",
+          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.29.2/Lokai-Windows-x64-2026.12.29.2.zip"
         },
         {
           "bytes": 602,
-          "name": "release_manifest_2026.12.29.1_20261229_035534.signed.json",
-          "sha256": "466de37c6c8f44e57c655fc3245bc6e4e5303edd0a3b3e53126b9865cb414470",
-          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.29.1/release_manifest_2026.12.29.1_20261229_035534.signed.json"
+          "name": "release_manifest_2026.12.29.2_20261229_054902.signed.json",
+          "sha256": "a3ce092e1a8bfe7a9376b7bef4b8e5e2770eded181d5867574e2e3341272bde7",
+          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.29.2/release_manifest_2026.12.29.2_20261229_054902.signed.json"
         },
         {
           "bytes": 113,
           "name": "release_signing_public_725b581025ee9ece.pem",
           "sha256": "1452ef3e3665d13b19dcc62fb80dddcada24ff97fa0d3aaa0f5687ee360fc5cc",
-          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.29.1/release_signing_public_725b581025ee9ece.pem"
+          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.29.2/release_signing_public_725b581025ee9ece.pem"
         },
         {
           "bytes": 335,
           "name": "SHA256SUMS.txt",
-          "sha256": "4f931b86e9b8fcd53fb3d747644a1f0eb98a506c86df66b87e3bf8aa6e522cfe",
-          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.29.1/SHA256SUMS.txt"
+          "sha256": "2fe4856e1aa86d7b9201f1f3a84de09c225089121e7d5498d8ccb9635823acb7",
+          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.29.2/SHA256SUMS.txt"
         }
       ],
       "bundle": {
-        "bytes": 106961155,
-        "name": "Lokai-Windows-x64-2026.12.29.1.zip",
-        "sha256": "77b82564dcf7cd1964e2d1fce4ed466d1b928dd4a93c37eb1cc63aca4d69ea1f",
-        "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.29.1/Lokai-Windows-x64-2026.12.29.1.zip"
+        "bytes": 106962257,
+        "name": "Lokai-Windows-x64-2026.12.29.2.zip",
+        "sha256": "7571c82e89f07590e06d885dc8a71ba61e5efb7d4f0c39c6297bfd1058305999",
+        "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.29.2/Lokai-Windows-x64-2026.12.29.2.zip"
       },
       "platform_id": "windows_x86_64",
-      "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-windows-2026.12.29.1",
+      "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-windows-2026.12.29.2",
       "runtime": "Qwen3 4B Instruct 2507 Q8 / CPU",
       "runtime_backends": [
         "cpu"
@@ -82,44 +82,44 @@
       ],
       "schema": "lokai.public-windows-download.v1",
       "source_commit": "36b856a3969cfb4cef7b43d9338d3f8fc84b04b8",
-      "version": "2026.12.29.1",
+      "version": "2026.12.29.2",
       "vision_models": []
     },
     {
       "assets": [
         {
-          "bytes": 2304107772,
-          "name": "Lokai-Linux-x86_64-2026.12.29.1.zip",
-          "sha256": "382855baac14cc5ef910622f5593fb7344afdaa10a7a65599c3c0b655eef31ff",
-          "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/65e3282d3d54b0840f30fca921b6146c044d76b7/apps/linux/2026.12.29.1/Lokai-Linux-x86_64-2026.12.29.1.zip"
+          "bytes": 2304108569,
+          "name": "Lokai-Linux-x86_64-2026.12.29.2.zip",
+          "sha256": "269244681162b8c4113bc2e4224a7e7464f4ef8d8c7ba7692a081c67cab5a6e2",
+          "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/81388eb2345af401f723c72ff19af128d809906c/apps/linux/2026.12.29.2/Lokai-Linux-x86_64-2026.12.29.2.zip"
         },
         {
           "bytes": 635,
-          "name": "release_manifest_2026.12.29.1_20261229_035022.signed.json",
-          "sha256": "bb5d9da39c39c306920e5f5aab0b14d444cf6b5e2c50480c73acc29aa49224bd",
-          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.29.1/release_manifest_2026.12.29.1_20261229_035022.signed.json"
+          "name": "release_manifest_2026.12.29.2_20261229_051150.signed.json",
+          "sha256": "45457de1391bd7d03e15133adc415903f8984132680d78cf2e49eb340f1d7bf6",
+          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.29.2/release_manifest_2026.12.29.2_20261229_051150.signed.json"
         },
         {
           "bytes": 113,
           "name": "release_signing_public_725b581025ee9ece.pem",
           "sha256": "1452ef3e3665d13b19dcc62fb80dddcada24ff97fa0d3aaa0f5687ee360fc5cc",
-          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.29.1/release_signing_public_725b581025ee9ece.pem"
+          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.29.2/release_signing_public_725b581025ee9ece.pem"
         },
         {
           "bytes": 336,
           "name": "SHA256SUMS.txt",
-          "sha256": "a9f3029607712909620d3a623e2d88df2de9fdf6f091e0c093b620ac4582bafc",
-          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.29.1/SHA256SUMS.txt"
+          "sha256": "274ef5efb812f458fb23177fedbee402f847d9099ec696b7d1af93d20c172b7b",
+          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.29.2/SHA256SUMS.txt"
         }
       ],
       "bundle": {
-        "bytes": 2304107772,
-        "name": "Lokai-Linux-x86_64-2026.12.29.1.zip",
-        "sha256": "382855baac14cc5ef910622f5593fb7344afdaa10a7a65599c3c0b655eef31ff",
-        "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/65e3282d3d54b0840f30fca921b6146c044d76b7/apps/linux/2026.12.29.1/Lokai-Linux-x86_64-2026.12.29.1.zip"
+        "bytes": 2304108569,
+        "name": "Lokai-Linux-x86_64-2026.12.29.2.zip",
+        "sha256": "269244681162b8c4113bc2e4224a7e7464f4ef8d8c7ba7692a081c67cab5a6e2",
+        "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/81388eb2345af401f723c72ff19af128d809906c/apps/linux/2026.12.29.2/Lokai-Linux-x86_64-2026.12.29.2.zip"
       },
       "platform_id": "linux_x86_64",
-      "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2026.12.29.1",
+      "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2026.12.29.2",
       "runtime": "CPU / NVIDIA CUDA",
       "runtime_backends": [
         "cpu",
@@ -147,7 +147,7 @@
       ],
       "schema": "lokai.public-linux-download.v1",
       "source_commit": "36b856a3969cfb4cef7b43d9338d3f8fc84b04b8",
-      "version": "2026.12.29.1",
+      "version": "2026.12.29.2",
       "vision_models": [
         "qwen4_35b_a3b_native_q4_source_v1"
       ],
@@ -205,8 +205,8 @@
       "version": "2026.12.26.5"
     }
   ],
-  "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-fabric-2026.12.29.1",
+  "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-fabric-2026.12.29.2",
   "schema": "lokai.public-offline-fabric-kit-download.v1",
   "signing_public_key_sha256": "725b581025ee9ece5ebd5cad9d6a20aaf9131ad25cf21f413f83a9fefc111a99",
-  "version": "2026.12.29.1"
+  "version": "2026.12.29.2"
 }
