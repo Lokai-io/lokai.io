@@ -55,6 +55,33 @@ single-GPU Q4 tests; those rows are not a controlled scaling comparison.
 The phone row is an owner's reported on-device app readout with 647 reused
 context tokens, not an instrumented benchmark. It is labeled accordingly.
 
+## Qwen4 images and long documents
+
+[Linux 2026.12.29.6](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2026.12.29.6)
+uses tiled attention to process images with Qwen4 35B A3B on NVIDIA CUDA.
+We timed the previous and new encoders on the same five images on one 24 GB
+RTX 3090. Each cell is one run, from native encoder execution to its receipt,
+not the time to download a model or produce a written answer.
+
+| Input | Image patches | Previous | Tiled |
+| --- | ---: | ---: | ---: |
+| Review controls | 5,400 | 6.206 s | 3.395 s |
+| Greenhouse image | 5,400 | 6.277 s | 3.393 s |
+| Inventory | 2,480 | 2.466 s | 1.894 s |
+| Layout grid | 1,936 | 2.070 s | 1.747 s |
+| Theater screen | 5,400 | 6.495 s | 3.493 s |
+
+In a separate controlled run, the tiled encoder and native text runtime
+processed 1,000,692 input positions, including 620 for the image. The question
+required combining a dispatch code near the start of a synthetic document
+with a schedule in the image. Qwen4 answered: "Finch: 11 crates, Bay D3,
+pickup 08:50, dispatch code COBALT." All four fields matched.
+
+Prompt processing took 669.565 seconds (about 1,495 positions/s). The whole
+request took 715 seconds, including setup, image work and the short reply.
+The document used repeated diagnostic text. This tests retrieval across a
+large input, not reasoning over a million unique facts or sustained generation.
+
 ## Hardware and scope
 
 ### Dense Qwen 27B: Historical Work And Later Replay
