@@ -3,35 +3,35 @@
     {
       "bytes": 6113,
       "name": "kit.json",
-      "sha256": "4ec3cfdafa39f41e66093f5af5ff2953cd1b2ed11c4d15b3bf670d51ac15fd8a",
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-fabric-2026.12.29.6/kit.json"
+      "sha256": "6498fc5365bf6d4247ec655b6a9dde3f02296c2a57102e0319211286b0f79adf",
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-fabric-2026.12.30.1/kit.json"
     },
     {
       "bytes": 666,
-      "name": "Lokai-Fabric-2026.12.29.6.signed.json",
-      "sha256": "7db1524ecd4347106d94ba8000913965cfc0a5ff6a1aa4e83694882c5242d364",
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-fabric-2026.12.29.6/Lokai-Fabric-2026.12.29.6.signed.json"
+      "name": "Lokai-Fabric-2026.12.30.1.signed.json",
+      "sha256": "7a675aa6d247bbb9a182cef13f1c282469eb6439d7b0036b2912e2286f66dc60",
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-fabric-2026.12.30.1/Lokai-Fabric-2026.12.30.1.signed.json"
     },
     {
       "bytes": 113,
       "name": "release_signing_public_725b581025ee9ece.pem",
       "sha256": "1452ef3e3665d13b19dcc62fb80dddcada24ff97fa0d3aaa0f5687ee360fc5cc",
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-fabric-2026.12.29.6/release_signing_public_725b581025ee9ece.pem"
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-fabric-2026.12.30.1/release_signing_public_725b581025ee9ece.pem"
     },
     {
       "bytes": 385,
       "name": "SHA256SUMS.txt",
-      "sha256": "9d7a409de506dcba758cbbfe4401909ea00f1bb5437e1ad634ac7bf1aa128df0",
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-fabric-2026.12.29.6/SHA256SUMS.txt"
+      "sha256": "aa78e03f39ae0db921a58b08889ed625efaa5a122f96f59030d0a9a27a36f447",
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-fabric-2026.12.30.1/SHA256SUMS.txt"
     }
   ],
   "bundle": {
-    "bytes": 3242019446,
-    "name": "Lokai-Fabric-2026.12.29.6.zip",
-    "sha256": "97e2dc770570f2fb76deed30348fb8a9a478f6fcc1e09b59414b0f4bad285490",
-    "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/261c10da00842977f64a87bb635e8df4eb91a118/apps/fabric/2026.12.29.6/Lokai-Fabric-2026.12.29.6.zip"
+    "bytes": 3242023038,
+    "name": "Lokai-Fabric-2026.12.30.1.zip",
+    "sha256": "e669785c6ad3745c65f8a2478f4526baf053e520646d04e0df3ddfb8ce2a4400",
+    "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/4de21fde60f69c2e2a854441e20609c7e8c3b33d/apps/fabric/2026.12.30.1/Lokai-Fabric-2026.12.30.1.zip"
   },
-  "kit_manifest_sha256": "4ec3cfdafa39f41e66093f5af5ff2953cd1b2ed11c4d15b3bf670d51ac15fd8a",
+  "kit_manifest_sha256": "6498fc5365bf6d4247ec655b6a9dde3f02296c2a57102e0319211286b0f79adf",
   "platforms": [
     {
       "assets": [
@@ -174,50 +174,50 @@
       "assets": [
         {
           "bytes": 823323249,
-          "name": "Lokai-Android-arm64-2026.12.29.3.apk",
-          "sha256": "4ecc8ba5e7e35385372ad3a0d24e868a05955c517c4bfe389cf39b3d121a5c2a",
-          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.29.3/Lokai-Android-arm64-2026.12.29.3.apk"
+          "name": "Lokai-Android-arm64-2026.12.30.1.apk",
+          "sha256": "f4d2b18f7e56aaddf7787de422a8bfe55600bb674e47e58794c1638fc4328b97",
+          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.30.1/Lokai-Android-arm64-2026.12.30.1.apk"
         },
         {
           "bytes": 799,
           "name": "android-build.json",
-          "sha256": "760f0e48e79c1af3f9a99a0063e2c85b4bcb1c90479195dae86f3b868a0c856e",
-          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.29.3/android-build.json"
+          "sha256": "f04ddbd72a75f49011f2593e8c598a79fcc28e717a20f57640b0373770f51b2e",
+          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.30.1/android-build.json"
         },
         {
           "bytes": 1281,
           "name": "artifact-audit.json",
-          "sha256": "8ceb9250493fc4375f59969b91fda6aecd0211ac2d7617ff44807ad22b315c50",
-          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.29.3/artifact-audit.json"
+          "sha256": "8594b15fb6d721b4357126172b3c53b3a4c4d5726b99cdc6f1f80692257e3e71",
+          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.30.1/artifact-audit.json"
         },
         {
-          "bytes": 433526,
+          "bytes": 437118,
           "name": "Lokai-Android-App-Source.zip",
-          "sha256": "8f9db13e396a8b6c99765baef6e08049be66147ca18e89df51b96577d57e88b8",
-          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.29.3/Lokai-Android-App-Source.zip"
+          "sha256": "04bc3c83f0cee3c72f046f09a040efd3b988ecbcb1ab09e3c57d5eb1e1a1311f",
+          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.30.1/Lokai-Android-App-Source.zip"
         },
         {
           "bytes": 373,
           "name": "SHA256SUMS.txt",
-          "sha256": "7ee52ffa7590be634be1c9b3ccf3119a2091146ad3655e81cb0b334b73f034a2",
-          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.29.3/SHA256SUMS.txt"
+          "sha256": "cb4e134d3e8ec5e999dafcb50addeeaa62f862ad31fb1b43a629352a756b877b",
+          "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.30.1/SHA256SUMS.txt"
         }
       ],
       "bundle": {
         "bytes": 823323249,
-        "name": "Lokai-Android-arm64-2026.12.29.3.apk",
-        "sha256": "4ecc8ba5e7e35385372ad3a0d24e868a05955c517c4bfe389cf39b3d121a5c2a",
-        "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.29.3/Lokai-Android-arm64-2026.12.29.3.apk"
+        "name": "Lokai-Android-arm64-2026.12.30.1.apk",
+        "sha256": "f4d2b18f7e56aaddf7787de422a8bfe55600bb674e47e58794c1638fc4328b97",
+        "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.30.1/Lokai-Android-arm64-2026.12.30.1.apk"
       },
       "certificate_sha256": "66df044eafedda6e214366c3ed8449be49c6d07872839afb3a4248a87df384dd",
       "platform_id": "android_arm64",
-      "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-android-2026.12.29.3",
+      "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-android-2026.12.30.1",
       "schema": "lokai.public-android-download.v1",
-      "version": "2026.12.29.3"
+      "version": "2026.12.30.1"
     }
   ],
-  "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-fabric-2026.12.29.6",
+  "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-fabric-2026.12.30.1",
   "schema": "lokai.public-offline-fabric-kit-download.v1",
   "signing_public_key_sha256": "725b581025ee9ece5ebd5cad9d6a20aaf9131ad25cf21f413f83a9fefc111a99",
-  "version": "2026.12.29.6"
+  "version": "2026.12.30.1"
 }
