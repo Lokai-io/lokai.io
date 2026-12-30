@@ -1,0 +1,45 @@
+{
+  "schema": "lokai.public-android-download.v1",
+  "platform_id": "android_arm64",
+  "version": "2026.12.30.2",
+  "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-android-2026.12.30.2",
+  "certificate_sha256": "66df044eafedda6e214366c3ed8449be49c6d07872839afb3a4248a87df384dd",
+  "bundle": {
+    "name": "Lokai-Android-arm64-2026.12.30.2.apk",
+    "sha256": "b533cfc14480a4563103aa5653dfb0f19f3c14766c65e19150bc2904a3d58eb5",
+    "bytes": 823339633,
+    "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.30.2/Lokai-Android-arm64-2026.12.30.2.apk"
+  },
+  "assets": [
+    {
+      "name": "Lokai-Android-arm64-2026.12.30.2.apk",
+      "sha256": "b533cfc14480a4563103aa5653dfb0f19f3c14766c65e19150bc2904a3d58eb5",
+      "bytes": 823339633,
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.30.2/Lokai-Android-arm64-2026.12.30.2.apk"
+    },
+    {
+      "name": "android-build.json",
+      "sha256": "9e6c62b14b0dc737fc3cff959395cb538ebf30aed57058fd81ed2719b45fa0e7",
+      "bytes": 799,
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.30.2/android-build.json"
+    },
+    {
+      "name": "artifact-audit.json",
+      "sha256": "e302df5f195c012d0aad8aaaa27ad91cb97e70e895ba3ac9732143fe47d6d704",
+      "bytes": 1281,
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.30.2/artifact-audit.json"
+    },
+    {
+      "name": "Lokai-Android-App-Source.zip",
+      "sha256": "097359806965b5ea9d5b939588ba6c94e489687ba8013a16bcabf01173d1ce2a",
+      "bytes": 445798,
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.30.2/Lokai-Android-App-Source.zip"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "sha256": "e9b46fa85000f0efb0ab1d54039800d9536820b3ee570aa7a3d32b7f7d1c8f24",
+      "bytes": 373,
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-android-2026.12.30.2/SHA256SUMS.txt"
+    }
+  ]
+}
