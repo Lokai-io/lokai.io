@@ -57,7 +57,7 @@ context tokens, not an instrumented benchmark. It is labeled accordingly.
 
 ## DeepSeek V4.1 Flash
 
-The [optional Linux terminal runner](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-deepseek-linux-2026.12.31.7)
+The [optional Linux terminal runner](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-deepseek-linux-2026.12.31.8)
 uses the existing app and weights. It does not change Model Workshop.
 Version .7 adds batched prompt attention with `--cuda --cuda-attention`. These
 individual runs used two Xeon Platinum 8160 CPUs, 187 GiB RAM, NVMe, one RTX
@@ -65,11 +65,18 @@ individual runs used two Xeon Platinum 8160 CPUs, 187 GiB RAM, NVMe, one RTX
 Only two lookup tables use Q4. The runner produces the first token during
 prefill. Decode counts each subsequent token ID, including the final stop.
 
-On a 378-token delivery question, warm time to first token was 24.19 and
+On .7, for a 378-token delivery question, warm time to first token was 24.19 and
 23.81 seconds with batching, versus 29.81 and 29.51 seconds without.
 After warm-up we tested on, off, off, on in one process, with fresh
 conversation state each time. All four returned 9 with matching expert
 routes. This measures prefill, not faster decode or first load.
+
+Version .8 also aligns CPU and GPU rounding in the expert activation.
+On a separate 380-token question, all four trials returned 9 with identical
+expert routes, including after a different question and with GPU fusion
+disabled for one trial. Each started with a fresh conversation. This is a
+consistency check on this machine, not a guarantee across devices.
+
 The table below records earlier releases.
 
 | Task and runner | First token | Timed tokens | Decode time | Decode rate |
