@@ -31,6 +31,7 @@
     "sha256": "1dd5064fb43f23108c674198b49b9fb240b1803812c3ab072e02534945c73dad",
     "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/0d846f806ddbd5cce90ffe6f5df19b6cbf25c976/apps/linux/2026.12.31.1/Lokai-Linux-x86_64-2026.12.31.1.zip"
   },
+  "deepseek_workshop": true,
   "platform_id": "linux_x86_64",
   "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2026.12.31.1",
   "runtime": "CPU / NVIDIA CUDA",
