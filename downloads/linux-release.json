@@ -1,6 +1,6 @@
 {
   "schema": "lokai.public-linux-download.v1",
-  "version": "2026.12.31.2",
+  "version": "2026.12.31.10",
   "platform_id": "linux_x86_64",
   "runtime_backends": [
     "cpu",
@@ -9,38 +9,38 @@
   "vision_models": [
     "qwen4_35b_a3b_native_q4_source_v1"
   ],
-  "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2026.12.31.2",
-  "source_commit": "da5015797d322c86dcee577743f9b4f6de2c9c9b",
+  "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2026.12.31.10",
+  "source_commit": "5157f89d8e01766357e8e80e57a8d0a85e9e672a",
   "bundle": {
-    "name": "Lokai-Linux-x86_64-2026.12.31.2.zip",
-    "sha256": "6739a6f005e889e791244dd5e20a304d1a453f6ea7565a0f466d6f7a111a1f8b",
-    "bytes": 2308784697,
-    "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/48f794dc28fdf2a374144fe833c1002f73614c76/apps/linux/2026.12.31.2/Lokai-Linux-x86_64-2026.12.31.2.zip"
+    "name": "Lokai-Linux-x86_64-2026.12.31.10.zip",
+    "sha256": "3333985f9811132a0359e18553d1170a6929028f866fa09aa885ccd4b9892f94",
+    "bytes": 2310427895,
+    "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/b1e5d0271c6b107be95e767037ce6200014e0583/apps/linux/2026.12.31.10/Lokai-Linux-x86_64-2026.12.31.10.zip"
   },
   "assets": [
     {
-      "name": "Lokai-Linux-x86_64-2026.12.31.2.zip",
-      "sha256": "6739a6f005e889e791244dd5e20a304d1a453f6ea7565a0f466d6f7a111a1f8b",
-      "bytes": 2308784697,
-      "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/48f794dc28fdf2a374144fe833c1002f73614c76/apps/linux/2026.12.31.2/Lokai-Linux-x86_64-2026.12.31.2.zip"
+      "name": "Lokai-Linux-x86_64-2026.12.31.10.zip",
+      "sha256": "3333985f9811132a0359e18553d1170a6929028f866fa09aa885ccd4b9892f94",
+      "bytes": 2310427895,
+      "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/b1e5d0271c6b107be95e767037ce6200014e0583/apps/linux/2026.12.31.10/Lokai-Linux-x86_64-2026.12.31.10.zip"
     },
     {
-      "name": "release_manifest_2026.12.31.2_20261231_113011.signed.json",
-      "sha256": "cf07b670bb572ac345b69f8bdbae8b21fe0a5d94013c17385a7a4fc23cffcae4",
-      "bytes": 635,
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.31.2/release_manifest_2026.12.31.2_20261231_113011.signed.json"
+      "name": "release_manifest_2026.12.31.10_20261231_144115.signed.json",
+      "sha256": "967b16c8a81845d44a3acda291e84d7db68c4b3db083fa4bc11c25dca7595c9c",
+      "bytes": 638,
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.31.10/release_manifest_2026.12.31.10_20261231_144115.signed.json"
     },
     {
       "name": "release_signing_public_725b581025ee9ece.pem",
       "sha256": "1452ef3e3665d13b19dcc62fb80dddcada24ff97fa0d3aaa0f5687ee360fc5cc",
       "bytes": 113,
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.31.2/release_signing_public_725b581025ee9ece.pem"
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.31.10/release_signing_public_725b581025ee9ece.pem"
     },
     {
       "name": "SHA256SUMS.txt",
-      "sha256": "6b6bebff35eabef6dc722bf852d05ba9fc5267bd8560cebdf805c73c4901d833",
-      "bytes": 336,
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.31.2/SHA256SUMS.txt"
+      "sha256": "e66fd4d6fe62147c5cbafa4907a6057a0f864628711a53719f85a4df6adb1870",
+      "bytes": 338,
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2026.12.31.10/SHA256SUMS.txt"
     }
   ],
   "runtime": "CPU / NVIDIA CUDA",
@@ -72,10 +72,15 @@
     "flux1_schnell_transformer_mixed_q4_q8": {
       "sha256": "4bb845f316fb68bf7acca3eb29563e5d5c784b00aebc9d5c3d106360b9846723",
       "pack_manifest_sha256": "4f3a1e193002d049a4ed7e53429f6472ffb4e757938822a4b73734a345099f8b"
+    },
+    "flux1_schnell_native_safetensors": {
+      "sha256": "5acd175464a25fd5b951a4cc48fcb268f0685f1b82a182cc29800fd7e340cde6",
+      "pack_manifest_sha256": "4cf1f0a92a116491423af9d474c9eac8cbf5fe7a0340d3ea05e105cd9dfca2e7"
     }
   },
   "studio_in_app_setup": true,
   "deepseek_workshop": true,
+  "deepseek_payload_sha256": "b4da9f3445ae812a1793a87f4bdab5ce46cb2b1b080c0da96e7ee1becc7c134b",
   "vision_scopes": [
     {
       "model_id": "qwen4_35b_a3b_native_q4_source_v1",

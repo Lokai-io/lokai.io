@@ -57,8 +57,10 @@ context tokens, not an instrumented benchmark. It is labeled accordingly.
 
 ## DeepSeek V4.1 Flash
 
-The [optional Linux terminal runner](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-deepseek-linux-2026.12.31.9)
-uses the existing app and weights. It does not change Model Workshop.
+[Linux app 2026.12.31.10](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2026.12.31.10)
+includes the .9 runner for Model Workshop and the terminal. If you keep an
+older app, the [optional Linux terminal runner](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-deepseek-linux-2026.12.31.9)
+uses your existing app and weights without updating its Model Workshop.
 Version .7 adds batched prompt attention with `--cuda --cuda-attention`. These
 individual runs used two Xeon Platinum 8160 CPUs, 187 GiB RAM, NVMe, one RTX
 3090, 40 workers, a 12 GiB GPU expert cache and the 418 GB Q4 lookup pack.
