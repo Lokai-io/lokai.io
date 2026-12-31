@@ -1,9 +1,9 @@
 {
   "schema": "lokai.public-performance.v1",
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "rate_definition": {
     "prefill": "Input tokens processed per second during the native prefill phase.",
-    "decode": "Timed generation steps per second during native decode. For documented no-MTP native rows, each timed step generates one token. Excludes setup, tool calls and review; not whole-request throughput or visible words per second.",
+    "decode": "Output tokens per second (tok/s) during decode, including internal tokens. Single-token timers count one token per timed step. Some reports divide all generated IDs, including the first, by decode time; see notes. The phone is an app readout, not an instrumented run.",
     "comparison": "These rows use different prompts, precisions and contexts. Compare only matching conditions. No MTP in listed server native-model runs."
   },
   "rows": [
@@ -21,7 +21,7 @@
       "prefill": 2759.1,
       "decode": 81.73397361088057,
       "scope": "Source-assisted work",
-      "note": "First turn of a synthetic 43,900-order task. 194 generated steps. Source excerpts assisted the answer; not unaided long-context recall. Private native candidate, no MTP.",
+      "note": "First turn of a synthetic 43,900-order task. 194 timed decode tokens. Source excerpts assisted the answer; not unaided long-context recall. Private native candidate, no MTP.",
       "evidence": "5ccbe1b077385dd546a838e441a8ce5f671e4ab6195978e4132e2a8cb278156e",
       "turn_evidence": "e3c8e619e5c475db83d57ba634da667dbb6c015d6953c58a49c64b295c057ff3"
     },
@@ -41,7 +41,7 @@
       "prefill": 1995.0,
       "decode": 62.404815266841204,
       "scope": "Million-token retained session",
-      "note": "Second turn reached 1,008,124 retained rows after 314 generated steps. Synthetic orders with source assistance, no MTP. This is a retained append, not one cold million-token prompt or whole-task throughput.",
+      "note": "Second turn reached 1,008,124 retained rows after 314 timed decode tokens. Synthetic orders with source assistance, no MTP. This is a retained append, not one cold million-token prompt or whole-task throughput.",
       "evidence": "5ccbe1b077385dd546a838e441a8ce5f671e4ab6195978e4132e2a8cb278156e",
       "turn_evidence": "21faaae58a5cbddbc4029c31215893be22753611bd2de885afb2925533e25ca4"
     },
@@ -54,14 +54,14 @@
       "backend": "CUDA",
       "input": "324 appended · 1,008,124 reused",
       "input_summary": "324 new",
-      "input_conditions": "1,008,124 prior rows reused; 1,008,611 retained at completion. The read rate covers only the new input.",
+      "input_conditions": "1,008,124 prior rows reused; 1,008,611 retained at completion. The prefill rate covers only the new input.",
       "appended_tokens": 324,
       "reused_tokens": 1008124,
       "retained_tokens": 1008611,
       "prefill": 446.0,
       "decode": 80.98879870258925,
       "scope": "Million-token retained follow-up",
-      "note": "163 generated steps with 1,008,611 rows retained at completion; 3.707 seconds whole turn. Native prompt phase 726 ms for only the new rows. Source-assisted synthetic task, no MTP. Later action-scope changes re-grounded a smaller context.",
+      "note": "163 timed decode tokens with 1,008,611 rows retained at completion; 3.707 seconds whole turn. Native prompt phase 726 ms for only the new rows. Source-assisted synthetic task, no MTP. Later action-scope changes re-grounded a smaller context.",
       "evidence": "5ccbe1b077385dd546a838e441a8ce5f671e4ab6195978e4132e2a8cb278156e",
       "turn_evidence": "5b0de3eff234c8371ab9f078ea3876f4fa57134eca1a51512a53ef331f76696a"
     },
@@ -83,7 +83,7 @@
       "decode_wall_us": 2437019,
       "whole_turn_wall_s": 690.853326808894,
       "scope": "Current-module native pressure",
-      "note": "Current dfad20df module: synthetic repeated equipment log with supplied source excerpts, followed by a retained correction. First request generated 135 tokens; 657.341090 s native prefill, 2.437019 s native decode, 690.853327 s whole turn. The correction reused 1,000,134 rows, appended 47, generated 135 at 65.37 steps/s and ended at 1,000,316 retained rows; whole correction 6.440911 s. No MTP. This tests physical context pressure and source-assisted correction, not unaided recall, whole-turn throughput, or installed-app qualification/publication.",
+      "note": "Decode uses all 135 generated IDs per turn, including the first, divided by decode time. Module dfad20df: synthetic repeated equipment log with supplied source excerpts, followed by a retained correction. First request generated 135 tokens; 657.341090 s native prefill, 2.437019 s native decode, 690.853327 s whole turn. The correction reused 1,000,134 rows, appended 47, generated 135 at 65.37 tok/s and ended at 1,000,316 retained rows; whole correction 6.440911 s. No MTP. This tests physical context pressure and source-assisted correction, not unaided recall, whole-turn throughput, or installed-app qualification/publication.",
       "evidence": "f9675da34caa2336495c4666fb737aaaa7ab34470ee0e69e0fbf3221309d2cc7",
       "evidence_kind": "public_native_context_qualification_sha256",
       "evidence_path": "public_runtime/qualifications/qwen4_native_q4_context_capacity_20261228.json",
@@ -143,7 +143,7 @@
       "prefill": 1596.0348167398836,
       "decode": 109.01829029588556,
       "scope": "Native model",
-      "note": "Five candidate runs; median per phase. 242 timed output steps in each first turn. No MTP.",
+      "note": "Five candidate runs; median per phase. 242 timed output tokens in each first turn. No MTP.",
       "evidence": "89c6dfbe740bae71d2598bd3d88842dd75f11cc4cfc065447c52c4c3d9bd4090"
     },
     {
@@ -157,7 +157,7 @@
       "prefill": 1426.23,
       "decode": 83.41,
       "scope": "Native model",
-      "note": "179 timed decode steps; first of a three-turn retained session. No MTP.",
+      "note": "179 timed decode tokens; first of a three-turn retained session. No MTP.",
       "evidence": "02c9ba6bfcbacefb7d41b11e635fa40a5821571b8af04f738c7d656c2a1e6cd2"
     },
     {
@@ -171,7 +171,7 @@
       "prefill": 852.04,
       "decode": 45.73,
       "scope": "Native model",
-      "note": "98 timed decode steps; initial answer missed a job ID, recovered on follow-up. Q8 history + recent BF16.",
+      "note": "98 timed decode tokens; initial answer missed a job ID, recovered on follow-up. Q8 history + recent BF16.",
       "evidence": "1f94a2f20caa7a23f924591ecd87bdc685cf76894af074e86d01c4519aae1d7a"
     },
     {
@@ -199,7 +199,7 @@
       "prefill": 1234.777,
       "decode": 41.865,
       "scope": "Server test, not bundled",
-      "note": "Found the three Saturday deliveries in 15,300 orders and calculated the second load correctly. No prompt reuse. 112 generated tokens, 111 timed steps. Private Flash Next profile, not the Qwen4 download.",
+      "note": "Found the three Saturday deliveries in 15,300 orders and calculated the second load correctly. No prompt reuse. 112 generated tokens, 111 timed decode tokens; the first came from prefill. Private Flash Next profile, not the Qwen4 download.",
       "evidence_kind": "installed_product_mission_receipt_sha256",
       "evidence": "465c625434b672f9becd32cade2291bc5046df2e0ba7b76c6a2d24bfa7e62a6c"
     },
@@ -214,7 +214,7 @@
       "prefill": 660.134,
       "decode": 33.199,
       "scope": "Tool work",
-      "note": "Historical December 8 private product run: four model calls, 1,632 output tokens. Ran 14 tests, wrote a report and read it back. Full task wall: 106.626 s. Aggregate native phase rates, not a prefill ceiling.",
+      "note": "Historical December 8 private product run: four model calls, 1,632 output tokens. Decode uses total output across the four calls. Ran 14 tests, wrote a report and read it back. Full task wall: 106.626 s. Aggregate native phase rates, not a prefill ceiling.",
       "evidence": "589bab62926fd0b477d9cb2663eb7a4262b1a0f79a40aa34800d93bbbfadea85",
       "evidence_kind": "model_module_sha256",
       "calls_evidence": "95aec19055cd6beec254cc193309e066381a0c5f835b5a2fddd8a77d32189707",
@@ -249,7 +249,7 @@
       "prefill": 1083.349,
       "decode": 32.489,
       "scope": "Private installed UI",
-      "note": "December 8 user question through the installed 32K primary-BF16 route. 8,404 prompt rows in 7.757429 s, zero reused rows, 2,616 generated tokens. KV-cold does not mean cold weights or filesystem cache. Workload is a user question, not the synthetic replay below; no question, answer or reasoning is exported.",
+      "note": "December 8 user question through the installed 32K primary-BF16 route. 8,404 prompt rows in 7.757429 s, zero reused rows, 2,616 generated tokens. Decode counts all generated IDs, including the first, over decode time. KV-cold does not mean cold weights or filesystem cache. Workload is a user question, not the synthetic replay below; no question, answer or reasoning is exported.",
       "evidence": "a3ff1f0524a41e7d747f1706d759b727a953eeb3bec4fa693568fb1ae4a1d3a5",
       "evidence_kind": "timing_extract_sha256",
       "turn_evidence": "20fcfbf8e6b39d06c568dd4830b4cabcd74dd31cb4be80998fd85d9575798761",
@@ -271,7 +271,7 @@
       "prefill": 1111.89079799067,
       "decode": 33.34173338244131,
       "scope": "Unadmitted native candidate",
-      "note": "December 25 synthetic job-code extraction replay. First request: 129 generated tokens to accepted EOS; output IDs match historical control. Same-process repeat: 1,133.26 tok/s read, 33.20 steps/s write, same 129 output IDs. No MTP. Native phase times exclude activation. Not an installed-app qualification; full matrix includes a failed 61,440-token attempt.",
+      "note": "December 25 synthetic job-code extraction replay. Decode counts all 129 generated IDs, including the first, over decode time. First request: 129 generated tokens to accepted EOS; output IDs match historical control. Same-process repeat: prefill 1,133.26 tok/s, decode 33.20 tok/s, same 129 output IDs. No MTP. Native phase times exclude activation. Not an installed-app qualification; full matrix includes a failed 61,440-token attempt.",
       "evidence": "bc0c2d52a4c181c26e70f8b3aa450eeda7d53e5dfa7b93d7b57bc5822e876fc8",
       "evidence_kind": "native_replay_receipt_sha256",
       "matrix_evidence": "58862244affb20e2819c31240a41ab0d187ff5493d99e506d6f3224cde9aabd3",
@@ -296,7 +296,7 @@
       "prefill": 995.5014482083242,
       "decode": 26.95494950334983,
       "scope": "Unadmitted native candidate",
-      "note": "December 25 synthetic job-code extraction replay. First request: 129 generated tokens to accepted EOS; output IDs match historical control. Same-process repeat: 991.73 tok/s read, 26.81 steps/s write, same 129 output IDs. No MTP. Different harness and much shorter output than the older 1,390-token restored-decode row; not a controlled speedup or installed-app qualification. Matrix also contains a failed 61,440-token attempt.",
+      "note": "December 25 synthetic job-code extraction replay. Decode counts all 129 generated IDs, including the first, over decode time. First request: 129 generated tokens to accepted EOS; output IDs match historical control. Same-process repeat: prefill 991.73 tok/s, decode 26.81 tok/s, same 129 output IDs. No MTP. Different harness and much shorter output than the older 1,390-token restored-decode row; not a controlled speedup or installed-app qualification. Matrix also contains a failed 61,440-token attempt.",
       "evidence": "0dc5dad27e631864a24383ffa34fea81eec70671312187b0e8e7ff282ae07b88",
       "evidence_kind": "native_replay_receipt_sha256",
       "matrix_evidence": "58862244affb20e2819c31240a41ab0d187ff5493d99e506d6f3224cde9aabd3",
@@ -335,7 +335,7 @@
       "prefill": 15.8124,
       "decode": 4.9879,
       "scope": "Native model",
-      "note": "242 timed output steps; 16 records plus a verified follow-up. This result is for the short input shown.",
+      "note": "242 timed output tokens; 16 records plus a verified follow-up. This result is for the short input shown.",
       "evidence": "c3244c4c4fa1d70200b389bce19d21de1afab2042771cba061a03f767773eec5"
     },
     {

@@ -3,15 +3,15 @@
 These records describe Lokai's own runs. They are not upstream model scores.
 The full machine-readable table is [performance.json](performance.json).
 
-## Read and write
+## Prefill and decode
 
-Read = input tokens / native prefill phase time.
-Write = timed generation steps / native decode phase time.
+Prefill (tok/s) = new input tokens divided by prompt processing time in seconds.
+Decode (tok/s) = output tokens divided by decode time in seconds.
 Neither includes installation, activation, network, tools, review or the full request wall.
 Rates can include model thinking tokens, not only visible answer text.
-For the documented no-MTP native rows, each timed decode step generates one
-token, so steps/s and generated tokens/s are equivalent for that timed phase.
-They are not visible words/s; first-token/setup timing can be outside that phase.
+Each timed step in the single-token runs produces one token, which may be a
+stop token. The first token may come from prefill. Some reports instead count
+all generated IDs over decode time, including that first token. See the row notes.
 The owner-reported phone readout is not retroactively given this instrumentation.
 
 Qwen4's 35B A3B label means about 35 billion total parameters with about 3 billion
@@ -21,11 +21,11 @@ appended input, reused rows and retained session size.
 
 Tool-work rows for Qwen4 aggregate native work in a completed engineering turn.
 For example, the 55,028 input tokens were processed over 22 calls with retained
-context, not as one 55,028-token cold prompt. The 1,790 timed decode steps ran
+context, not as one 55,028-token cold prompt. The 1,790 timed decode tokens ran
 inside a 102.711-second task that also used tools. The later turn took 15.852 seconds.
 
 Bonsai's 4,076-input row uses the median of five matched candidate runs.
-Each generated 242 timed steps. Larger Bonsai rows use one complete first request
+Each timed 242 output tokens. Larger Bonsai rows use one complete first request
 in a three-turn retained session. The 260,523-input answer missed a job ID;
 it was recovered in a follow-up. No MTP was used for those runs.
 
@@ -37,8 +37,8 @@ The 247,486-token Flash Next row is a separate test in the installed private
 workspace, not a model included in the desktop downloads. The request used no
 prior context. The model found orders 108, 7,591 and 15,218 in a 15,300-order
 manifest. It correctly reported 19 boxes total and 7 left after the first trip.
-Reading the prompt took 200.43 seconds and 111 timed decode steps took 2.65
-seconds. Faster generation alone does not shorten that initial read.
+Prefill took 200.43 seconds. Decode covered 111 of 112 output tokens in 2.65
+seconds. The first token came from prefill.
 
 The Xeon row uses a real Qwen3 4B Q8 conversation from exported source on one
 24-core CPU socket and its local memory. The N100 Q4 row uses three threads.
@@ -54,6 +54,29 @@ single-GPU Q4 tests; those rows are not a controlled scaling comparison.
 
 The phone row is an owner's reported on-device app readout with 647 reused
 context tokens, not an instrumented benchmark. It is labeled accordingly.
+
+## DeepSeek V4.1 Flash
+
+The [optional Linux terminal runner](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-deepseek-linux-2026.12.31.5)
+uses the existing app and weights. It does not change Model Workshop. These
+individual runs used two Xeon Platinum 8160 CPUs, 187 GiB RAM, NVMe, one RTX
+3090, 40 workers, a 12 GiB GPU expert cache and the 418 GB Q4 lookup pack.
+Only two lookup tables use Q4. The runner produces the first token during
+prefill. Decode counts each subsequent token ID, including the final stop.
+
+| Task and runner | First token | Timed tokens | Decode time | Decode rate |
+| --- | ---: | ---: | ---: | ---: |
+| Warm dispatch, .4 | 15.40 s | 313 | 58.84 s | 5.32 tok/s |
+| Warm dispatch, .5 | 16.20 s | 313 | 58.02 s | 5.39 tok/s |
+| Python after task switch, .5 | 14.27 s | 289 | 101.07 s | 2.86 tok/s |
+| Same Python task repeated, .5 | 11.49 s | 289 | 59.02 s | 4.90 tok/s |
+
+The dispatch runs both took about 74 seconds including the first token.
+Generating a Python function and tests twice on **the same version** shows
+why cache state matters: a new task may need different parts of the model.
+The repeat could reuse data in memory. The process read 65.47 GB from disk
+during decode after the switch, versus 3 MB on repeat. This is not a version
+speedup. For each task, token IDs and expert choices matched across versions.
 
 ## Qwen4 images and long documents
 
@@ -91,7 +114,7 @@ the highest possible prefill speed. Both are from December 8 and use Q4_K
 weights with BF16 primary KV on the 24 GB RTX 3090. The first aggregates four
 tool-work calls (1,632 output tokens, 106.626 s whole task); the second is a
 standalone 30,720-token submission, with 30,719 prefilled rows and the last
-input held for continuation. Its 26.62 steps/s is sustained restored decode
+input held for continuation. Its 26.62 tok/s is sustained restored decode
 over a 1,390-token answer to EOS. It is not a 129-token decode test.
 
 The same day's private installed UI timing extract records 8,404 submitted
@@ -104,10 +127,10 @@ exports neither the question nor the answer or reasoning.
 On December 25, a separate native candidate replayed synthetic job-code
 extraction with Q4_K / BF16 KV, no MTP, on the same server's RTX 3090:
 
-| Submitted Input | First Request Read / Write | Same-Process Repeat Read / Write | Output Tokens Per Request |
+| Submitted Input | First Request Prefill / Decode | Same-Process Repeat Prefill / Decode | Output Tokens Per Request |
 | --- | --- | --- | ---: |
-| 8,192 | 1,111.89 tok/s / 33.34 steps/s | 1,133.26 tok/s / 33.20 steps/s | 129 |
-| 30,720 | 995.50 tok/s / 26.95 steps/s | 991.73 tok/s / 26.81 steps/s | 129 |
+| 8,192 | 1,111.89 tok/s / 33.34 tok/s | 1,133.26 tok/s / 33.20 tok/s | 129 |
+| 30,720 | 995.50 tok/s / 26.95 tok/s | 991.73 tok/s / 26.81 tok/s | 129 |
 
 Both requests at each size reached accepted EOS and matched their historical
 output-token control exactly. The table displays the first request; the repeat
@@ -146,14 +169,14 @@ specific text workloads, not image throughput.
 Qwen4 35B A3B with the native mixed-precision source-derived pack reached
 1,008,611 retained rows on the RTX 3090. These records come from a source-assisted
 synthetic task with 43,900 orders, not unaided recall or a single cold million-token
-prompt. The first turn processed 498,102 new tokens at 2,759.1 tokens/s and decoded
-194 steps at 81.73 steps/s. The second appended 509,514 tokens while reusing
-498,296, at 1,995.0 tokens/s prefill and 62.40 steps/s decode, retaining 1,008,124.
-The next turn reused all 1,008,124 rows, appended 324, and generated 163 steps at
-80.99 steps/s. It completed in 3.707 seconds overall and retained 1,008,611 rows.
+prompt. The first turn processed 498,102 new tokens at 2,759.1 tok/s and decoded
+194 tokens at 81.73 tok/s. The second appended 509,514 tokens while reusing
+498,296, at 1,995.0 tok/s prefill and 62.40 tok/s decode, retaining 1,008,124.
+The next turn reused all 1,008,124 rows, appended 324, and decoded 163 tokens at
+80.99 tok/s. It completed in 3.707 seconds overall and retained 1,008,611 rows.
 
 No MTP was used. Native prompt phase for the 324-row append was about 726 ms;
-the 446 tokens/s rate describes only that small append, not rereading a million
+the 446 tok/s rate describes only that small append, not rereading a million
 tokens. Later action-scope changes re-grounded a smaller working context. This
 was a private server route and does not extend the Windows CPU app's admitted
 capacity. The recorded report SHA-256 is
@@ -165,13 +188,13 @@ The later public native qualification uses the current `dfad20df` Qwen4 module,
 the same public mixed-Q4 source pack, unchanged precision and no MTP. On the RTX
 3090 24 GB it processed **1,000,000 cold input rows** in 657.341090 seconds of
 native prefill (**1,521.28 tok/s**) and generated 135 tokens in 2.437019 native
-decode seconds (**55.40 steps/s**). Whole-turn wall was **690.853327 seconds**,
+decode seconds (**55.40 tok/s**). Whole-turn wall was **690.853327 seconds**,
 not the sum of just the two displayed native phases.
 
 The workload is a repeated synthetic equipment log with supplied delivery
 excerpts, followed by a retained correction. The correction reused 1,000,134
 rows, appended 47 and generated another 135 tokens in 2.065287 native decode
-seconds (**65.37 steps/s**), ending at 1,000,316 retained rows. Its prompt phase
+seconds (**65.37 tok/s**), ending at 1,000,316 retained rows. Its prompt phase
 took 4.325331 seconds for the small append; whole correction wall was 6.440911
 seconds. That is not another cold million-token read.
 
