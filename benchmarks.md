@@ -57,8 +57,10 @@ context tokens, not an instrumented benchmark. It is labeled accordingly.
 
 ## DeepSeek V4.1 Flash
 
-The [optional Linux terminal runner](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-deepseek-linux-2026.12.31.5)
-uses the existing app and weights. It does not change Model Workshop. These
+The [optional Linux terminal runner](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-deepseek-linux-2026.12.31.6)
+uses the existing app and weights. It does not change Model Workshop.
+Version .6 adds independent requests with shared weights. The .4 and .5
+numbers below are measurements of those earlier builds, not .6. These
 individual runs used two Xeon Platinum 8160 CPUs, 187 GiB RAM, NVMe, one RTX
 3090, 40 workers, a 12 GiB GPU expert cache and the 418 GB Q4 lookup pack.
 Only two lookup tables use Q4. The runner produces the first token during
