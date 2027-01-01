@@ -247,9 +247,11 @@ The older tower used a Radeon Tahiti / HD 7970 / R9 280X with about 3 GB,
 a GTX 960 with 4 GB and an i7-4790K host. Data movement and memory budgets
 matter on that PCIe platform. Vulkan is the backend in the listed GPU tests.
 
-**Try it on your machine.** The [portable Qwen3 4B runner](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-qwen3-portable-2026.12.31.1)
+**Try it on your machine.** The [portable Qwen3 4B runner](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-qwen3-portable-2026.12.31.2)
 uses the same Compact Q4 and Q8 model files as the app. It can run on CPU,
-use one Vulkan GPU or split a model across two cards. This is a separate
+use one Vulkan GPU or split a model across two cards. Request a longer
+window to let a dedicated card keep some history in system RAM. Optional
+eight-bit history takes less space but may change answers. This is a separate
 text program, not a change to the desktop model picker.
 [Setup, overrides and other model choices](https://github.com/Lokai-io/lokai-engine/blob/main/MODELS.md#portable-qwen3).
 
