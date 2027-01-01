@@ -61,7 +61,21 @@ The [portable Qwen3 runner](https://github.com/Lokai-io/lokai-engine/releases/ta
 can use system RAM for conversation history. On the Linux tower we kept
 the same Compact Q4 weights on the Radeon Tahiti and set a 2,650 MiB GPU
 budget. The optional `:q8` changes history precision, not model weights.
-The complete Linux app's Radeon chat trial still uses a 2,048-token window.
+
+In the [complete Linux app](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2026.12.31.12),
+the Radeon chat option now fits **4,096 tokens** with 16-bit history.
+It keeps 29 layers of history on the card and seven in system RAM.
+The installed runtime read a 3,475-token prompt at 53.2 tokens/s and
+returned `PINE-729`. Asked which tree the code named, it read just 24
+new tokens, reused all 3,481 prior rows and answered `PINE`. The first
+reply had only six decode steps (21.5 tokens/s), not a sustained run.
+Switch back to CPU for tools or up to 8,192 tokens with the same weights.
+
+On a separate dispatch task, the same installed Radeon route read 104
+tokens at 95.6 tokens/s and decoded 359 steps at 32.9 tokens/s. It kept
+the three orders intact on two trips (eight crates, then six). The note
+correctly specified delivery after 3 PM but omitted the number in one
+summary cell. These rates exclude app startup and model loading.
 
 | Portable setting | History layers on GPU / in RAM | Rows retained after two turns | Prefill tok/s | Short reply tok/s |
 | --- | --- | ---: | ---: | ---: |
@@ -91,7 +105,7 @@ compressed history is optional, not a measurement of overall accuracy.
 
 ## DeepSeek V4.1 Flash
 
-[Linux app 2026.12.31.11](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2026.12.31.11)
+[Linux app 2026.12.31.12](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2026.12.31.12)
 includes the runner for Model Workshop and the terminal. If you keep an
 older app, the [optional Linux terminal runner](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-deepseek-linux-2026.12.31.9)
 uses your existing app and weights without updating its Model Workshop.
