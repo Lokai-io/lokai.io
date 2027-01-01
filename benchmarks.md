@@ -247,8 +247,21 @@ The older tower used a Radeon Tahiti / HD 7970 / R9 280X with about 3 GB,
 a GTX 960 with 4 GB and an i7-4790K host. Data movement and memory budgets
 matter on that PCIe platform. Vulkan is the backend in the listed GPU tests.
 
+**Try it on your machine.** The [portable Qwen3 4B runner](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-qwen3-portable-2026.12.31.1)
+uses the same Compact Q4 and Q8 model files as the app. It can run on CPU,
+use one Vulkan GPU or split a model across two cards. This is a separate
+text program, not a change to the desktop model picker.
+[Setup, overrides and other model choices](https://github.com/Lokai-io/lokai-engine/blob/main/MODELS.md#portable-qwen3).
+
 The low-power desktop was an Intel N100 mini PC on Windows. The phone was
 a Moto G Stylus using local CPU execution.
+
+The Bonsai 27B numbers above come from CUDA on the 3090. Separate tests used
+the N100's integrated GPU for parts of prompt processing before CPU decode,
+and ran Bonsai on the phone's ARM CPU with optional Vulkan projections.
+Those experiments did not establish end-to-end zero-copy execution or a
+faster GPU path on the phone. The [Bonsai CUDA source example](https://github.com/Lokai-io/lokai-engine/blob/main/HARDWARE.md#run-two-turns-on-cuda)
+is not an installed chat option.
 
 Each record has an evidence identifier when an instrumented receipt or exact
 module identity is available. The receipt source was checked privately before
