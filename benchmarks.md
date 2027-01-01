@@ -55,10 +55,36 @@ single-GPU Q4 tests; those rows are not a controlled scaling comparison.
 The phone row is an owner's reported on-device app readout with 647 reused
 context tokens, not an instrumented benchmark. It is labeled accordingly.
 
+## Longer chats on a 3 GB Radeon
+
+The [portable Qwen3 runner](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-qwen3-portable-2026.12.31.2)
+can use system RAM for conversation history. On the Linux tower we kept
+the same Compact Q4 weights on the Radeon Tahiti and set a 2,650 MiB GPU
+budget. The optional `:q8` changes history precision, not model weights.
+The complete Linux app's Radeon chat trial still uses a 2,048-token window.
+
+| Portable setting | History layers on GPU / in RAM | Rows retained after two turns | Prefill tok/s | Short reply tok/s |
+| --- | --- | ---: | ---: | ---: |
+| `4096:q8` | 36 / 0 | 3,658 | 82.8 | 30.3 |
+| `8192:q8` | 28 / 8 | 7,508 | 41.3 | 17.4 |
+
+Both runs retrieved a code from before a long stretch of repeated words
+and identified its tree in a follow-up without rereading the first turn.
+These are short-answer rates from the extracted ZIP, not sustained decode
+or a general quality benchmark. The same 8K request with 16-bit history
+did not finish within 450 seconds. More system RAM adds capacity, not
+necessarily speed.
+
+On a separate dispatch task with 285 unrelated orders, the 4K reply ran
+out of space. The 8K run finished, then reused 4,402 rows to recover the
+gate and delivery time. It also incorrectly treated the arrival restriction
+as a restriction on departure time. Remembering facts does not guarantee
+correct planning.
+
 ## DeepSeek V4.1 Flash
 
-[Linux app 2026.12.31.10](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2026.12.31.10)
-includes the .9 runner for Model Workshop and the terminal. If you keep an
+[Linux app 2026.12.31.11](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2026.12.31.11)
+includes the runner for Model Workshop and the terminal. If you keep an
 older app, the [optional Linux terminal runner](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-deepseek-linux-2026.12.31.9)
 uses your existing app and weights without updating its Model Workshop.
 Version .7 adds batched prompt attention with `--cuda --cuda-attention`. These
