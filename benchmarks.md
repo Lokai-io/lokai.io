@@ -57,10 +57,11 @@ context tokens, not an instrumented benchmark. It is labeled accordingly.
 
 ## Longer chats on a 3 GB Radeon
 
-The [portable Qwen3 runner](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-qwen3-portable-2026.12.31.2)
+The [portable Qwen3 runner](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-qwen3-portable-2026.12.31.3)
 can use system RAM for conversation history. On the Linux tower we kept
 the same Compact Q4 weights on the Radeon Tahiti and set a 2,650 MiB GPU
-budget. The optional `:q8` changes history precision, not model weights.
+budget. The optional `:q8` and `:recent` modes change conversation history
+precision, not model weights.
 
 In the [complete Linux app](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2026.12.31.12),
 the Radeon chat option now fits **4,096 tokens** with 16-bit history.
@@ -95,13 +96,29 @@ gate and delivery time. It also incorrectly treated the arrival restriction
 as a restriction on departure time. Remembering facts does not guarantee
 correct planning.
 
-**When accuracy matters, start without `:q8`.** We also ran the same
+**When accuracy matters, start with 16-bit history.** We also ran the same
 short truck question through the native workspace module on that Radeon.
 With 16-bit history, the 4K and 8K plans reproduced the original 2K
 answer token for token: two trips of six and eight crates. With eight-bit
 history, both sizes proposed putting eleven crates on a ten-crate truck.
 The model weights and input were unchanged. This example shows why
 compressed history is optional, not a measurement of overall accuracy.
+
+**A middle ground for small cards.** The portable runner's experimental
+`:recent` option reads the current and previous 128-token pages at 16 bits
+and older history at 8 bits. With this strategy, the native Vulkan module
+reproduced all 139 output tokens of the original truck answer at both
+4K and 8K. This short example fits inside the precise part of the cache.
+At 4K, all 36 layers of history fit on the card in 387 MiB. The module
+read the 3,475-token prompt at 81.3 tokens/s, answered `PINE-729`, reused
+3,481 rows and answered `PINE`. This is a separate native test, not a
+change to the full app's default.
+
+In the Linux portable runner, `8192:recent` used 684 MiB for history,
+with 24 layers on the card and 12 in system RAM. It read 7,165 tokens
+at 33.8 tokens/s, retrieved the code, and reused 7,171 rows for the
+correct follow-up. Its short reply ran at 14.7 tokens/s. This was slower
+than the all-eight-bit run above, which kept more layers on the card.
 
 ## DeepSeek V4.1 Flash
 
@@ -295,7 +312,7 @@ The older tower used a Radeon Tahiti / HD 7970 / R9 280X with about 3 GB,
 a GTX 960 with 4 GB and an i7-4790K host. Data movement and memory budgets
 matter on that PCIe platform. Vulkan is the backend in the listed GPU tests.
 
-**Try it on your machine.** The [portable Qwen3 4B runner](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-qwen3-portable-2026.12.31.2)
+**Try it on your machine.** The [portable Qwen3 4B runner](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-qwen3-portable-2026.12.31.3)
 uses the same Compact Q4 and Q8 model files as the app. It can run on CPU,
 use one Vulkan GPU or split a model across two cards. Request a longer
 window to let a dedicated card keep some history in system RAM. Optional
