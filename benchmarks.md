@@ -81,6 +81,14 @@ gate and delivery time. It also incorrectly treated the arrival restriction
 as a restriction on departure time. Remembering facts does not guarantee
 correct planning.
 
+**When accuracy matters, start without `:q8`.** We also ran the same
+short truck question through the native workspace module on that Radeon.
+With 16-bit history, the 4K and 8K plans reproduced the original 2K
+answer token for token: two trips of six and eight crates. With eight-bit
+history, both sizes proposed putting eleven crates on a ten-crate truck.
+The model weights and input were unchanged. This example shows why
+compressed history is optional, not a measurement of overall accuracy.
+
 ## DeepSeek V4.1 Flash
 
 [Linux app 2026.12.31.11](https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2026.12.31.11)
