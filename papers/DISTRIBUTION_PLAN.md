@@ -44,9 +44,9 @@ The [download page](https://lokai.io/#download) lists the published complete app
 their versions, included execution backends and signed checksums. Its
 [Windows](https://lokai.io/downloads/windows-release.json),
 [Linux](https://lokai.io/downloads/linux-release.json) and
-[Android](https://lokai.io/downloads/android-release.json) records are the current
-publication inventory. Read these records and the linked release notes instead
-of treating the age of this guide as a release-status check.
+[standalone Android](https://lokai.io/downloads/android-update.json) records
+describe individual downloads. The [Android app inside the offline kit](https://lokai.io/downloads/android-release.json)
+can be older. Check the linked release notes for your device.
 
 The Windows browser-workspace bundle includes the Qwen3 4B Q8 CPU route. The
 Linux CPU/CUDA bundle also includes the Qwen4 CUDA image companion. The standalone
@@ -61,6 +61,34 @@ downloads and inference campaigns for documentation or unrelated changes.
 Source-model context limits, tested engineering recipes and the packaged default
 are different facts; use the installed context receipt and release notes. Do not
 advertise a source archive as an app or an unshipped recipe as the default.
+
+### Updating Without Downloading Models Again
+
+If your menu has **App updates**, choose **Check for updates**. This checks
+the version list at lokai.io for the computer running the workspace, not the
+phone or laptop you happen to be using. Open the release notes on GitHub to
+see what changed before deciding whether to download. Daily checks are off
+unless you enable them in that browser. They run while the workspace is open
+and visible. No update is installed in the background.
+
+If you do not see this option, use [Downloads](https://lokai.io/#download)
+and select your platform. Older apps do not automatically gain this feature.
+Refreshing a browser after the host changes its interface is not an app upgrade.
+
+1. In the old app, open **Local models**. For each model, choose **Save model
+   location** or **Where are my files? > Remember for future installs**.
+2. Keep that folder. Extract the complete new app into a different folder.
+   Do not overwrite the old one. Saving a model location does not move your
+   chats, projects or settings into a new installation.
+3. Under the same computer account, open **Local models** in the new app.
+   Choose **Use saved model** for a matching pack, or **Use existing files**
+   if available. Lokai checks the files and asks before using them. Try a
+   question before switching over. Keep the original files while in use.
+
+On Android, use the phone download on [Downloads](https://lokai.io/#download).
+If you have **Settings & details > App updates**, it opens that page in your
+browser after confirmation. Choose **Update**, never uninstall to force an
+upgrade.
 
 ### What To Install On Each Device
 

@@ -1,6 +1,6 @@
 {
   "schema": "lokai.public-linux-download.v1",
-  "version": "2027.01.01.1",
+  "version": "2027.01.02.1",
   "platform_id": "linux_x86_64",
   "runtime_backends": [
     "cpu",
@@ -10,38 +10,38 @@
   "vision_models": [
     "qwen4_35b_a3b_native_q4_source_v1"
   ],
-  "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2027.01.01.1",
-  "source_commit": "1ee5c3e6af76792fe4546524c806fbf22ea3a5f7",
+  "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-linux-2027.01.02.1",
+  "source_commit": "5ee5c4ad4474206a29f50b4e0095c4f5c9a7ac9a",
   "bundle": {
-    "name": "Lokai-Linux-x86_64-2027.01.01.1.zip",
-    "sha256": "6149b6f5a18b26b85b1889859811cdfbf45afa6f639c274a223fedec5ecf7395",
-    "bytes": 2313101517,
-    "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/3eeedc8d1325983e68ca2b1cd3953c390d9e4fbb/apps/linux/2027.01.01.1/Lokai-Linux-x86_64-2027.01.01.1.zip"
+    "name": "Lokai-Linux-x86_64-2027.01.02.1.zip",
+    "sha256": "1939268f09ba005a5028badcb3950722950c079501e6b25c2f057da4967ffadc",
+    "bytes": 2313105966,
+    "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/07107a81a66d4d5db8a8c56cb25b0f9533bca76d/apps/linux/2027.01.02.1/Lokai-Linux-x86_64-2027.01.02.1.zip"
   },
   "assets": [
     {
-      "name": "Lokai-Linux-x86_64-2027.01.01.1.zip",
-      "sha256": "6149b6f5a18b26b85b1889859811cdfbf45afa6f639c274a223fedec5ecf7395",
-      "bytes": 2313101517,
-      "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/3eeedc8d1325983e68ca2b1cd3953c390d9e4fbb/apps/linux/2027.01.01.1/Lokai-Linux-x86_64-2027.01.01.1.zip"
+      "name": "Lokai-Linux-x86_64-2027.01.02.1.zip",
+      "sha256": "1939268f09ba005a5028badcb3950722950c079501e6b25c2f057da4967ffadc",
+      "bytes": 2313105966,
+      "url": "https://huggingface.co/Lokai-Sovereign/lokai-mlf-catalog/resolve/07107a81a66d4d5db8a8c56cb25b0f9533bca76d/apps/linux/2027.01.02.1/Lokai-Linux-x86_64-2027.01.02.1.zip"
     },
     {
-      "name": "release_manifest_2027.01.01.1_20270101_194736.signed.json",
-      "sha256": "946ed06a4dab250cbc01beec8ab999467c98a7bf8e35d5ded18c11ee741c5d7a",
+      "name": "release_manifest_2027.01.02.1_20270101_222223.signed.json",
+      "sha256": "540b9d7b15537154fe45be567a2de7f38b823a2929c83041f56acce3930629de",
       "bytes": 635,
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2027.01.01.1/release_manifest_2027.01.01.1_20270101_194736.signed.json"
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2027.01.02.1/release_manifest_2027.01.02.1_20270101_222223.signed.json"
     },
     {
       "name": "release_signing_public_725b581025ee9ece.pem",
       "sha256": "1452ef3e3665d13b19dcc62fb80dddcada24ff97fa0d3aaa0f5687ee360fc5cc",
       "bytes": 113,
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2027.01.01.1/release_signing_public_725b581025ee9ece.pem"
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2027.01.02.1/release_signing_public_725b581025ee9ece.pem"
     },
     {
       "name": "SHA256SUMS.txt",
-      "sha256": "c9d02f811e372f4c0c0999ab4d17a119f38ad4c39102e71ca07e568aead33ec7",
+      "sha256": "7e52d41749a4064269ef9de80a92b9df6f83325c7deb8bc0ebd3f16bd1696d2d",
       "bytes": 336,
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2027.01.01.1/SHA256SUMS.txt"
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-linux-2027.01.02.1/SHA256SUMS.txt"
     }
   ],
   "runtime": "CPU / NVIDIA CUDA / Vulkan chat trial",
