@@ -1,52 +1,53 @@
 {
-  "assets": [
-    {
-      "bytes": 106971241,
-      "name": "Lokai-Windows-x64-2026.12.29.3.zip",
-      "sha256": "6fbce8c8efcc83657aad01faa4d5ce2dec0b17c082d9cd8190c2d319c64a7def",
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.29.3/Lokai-Windows-x64-2026.12.29.3.zip"
-    },
-    {
-      "bytes": 602,
-      "name": "release_manifest_2026.12.29.3_20261229_095728.signed.json",
-      "sha256": "61be1133c208428031f9544410e686fe90b54b137b5f7bbb442fe067e4bfc5e3",
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.29.3/release_manifest_2026.12.29.3_20261229_095728.signed.json"
-    },
-    {
-      "bytes": 113,
-      "name": "release_signing_public_725b581025ee9ece.pem",
-      "sha256": "1452ef3e3665d13b19dcc62fb80dddcada24ff97fa0d3aaa0f5687ee360fc5cc",
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.29.3/release_signing_public_725b581025ee9ece.pem"
-    },
-    {
-      "bytes": 335,
-      "name": "SHA256SUMS.txt",
-      "sha256": "4be5c564d2c76089c7fb4ef93259db6fcab4ba813e1cdbb4dc0238065e859d7f",
-      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.29.3/SHA256SUMS.txt"
-    }
-  ],
-  "bundle": {
-    "bytes": 106971241,
-    "name": "Lokai-Windows-x64-2026.12.29.3.zip",
-    "sha256": "6fbce8c8efcc83657aad01faa4d5ce2dec0b17c082d9cd8190c2d319c64a7def",
-    "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2026.12.29.3/Lokai-Windows-x64-2026.12.29.3.zip"
-  },
+  "schema": "lokai.public-windows-download.v1",
+  "version": "2027.01.02.1",
   "platform_id": "windows_x86_64",
-  "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-windows-2026.12.29.3",
-  "runtime": "Qwen3 4B Instruct 2507 Q8 / CPU",
   "runtime_backends": [
     "cpu"
   ],
-  "runtime_models": [
+  "vision_models": [],
+  "release_url": "https://github.com/Lokai-io/lokai-engine/releases/tag/lokai-windows-2027.01.02.1",
+  "source_commit": "5ee5c4ad4474206a29f50b4e0095c4f5c9a7ac9a",
+  "bundle": {
+    "name": "Lokai-Windows-x64-2027.01.02.1.zip",
+    "sha256": "39e7967bacc51335ced8c1da794d972f9111cddd9f663810d582ed3fb3a4b071",
+    "bytes": 107312834,
+    "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2027.01.02.1/Lokai-Windows-x64-2027.01.02.1.zip"
+  },
+  "assets": [
     {
-      "backend_id": "cpu",
-      "maximum_context_rows": 8192,
-      "maximum_prompt_rows": 7168,
-      "model_id": "qwen3_4b_instruct_2507_q8"
+      "name": "Lokai-Windows-x64-2027.01.02.1.zip",
+      "sha256": "39e7967bacc51335ced8c1da794d972f9111cddd9f663810d582ed3fb3a4b071",
+      "bytes": 107312834,
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2027.01.02.1/Lokai-Windows-x64-2027.01.02.1.zip"
+    },
+    {
+      "name": "release_manifest_2027.01.02.1_20270101_232239.signed.json",
+      "sha256": "a0b98a7d81d6134626187f046d984f645108268d1e3245d03baca5db23e72371",
+      "bytes": 602,
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2027.01.02.1/release_manifest_2027.01.02.1_20270101_232239.signed.json"
+    },
+    {
+      "name": "release_signing_public_725b581025ee9ece.pem",
+      "sha256": "1452ef3e3665d13b19dcc62fb80dddcada24ff97fa0d3aaa0f5687ee360fc5cc",
+      "bytes": 113,
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2027.01.02.1/release_signing_public_725b581025ee9ece.pem"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "sha256": "e28f083b4a4ec9dfb1a4b8f8344744e2413711a14202e2cdb638c2e1e800bc40",
+      "bytes": 335,
+      "url": "https://github.com/Lokai-io/lokai-engine/releases/download/lokai-windows-2027.01.02.1/SHA256SUMS.txt"
     }
   ],
-  "schema": "lokai.public-windows-download.v1",
-  "source_commit": "36b856a3969cfb4cef7b43d9338d3f8fc84b04b8",
-  "version": "2026.12.29.3",
-  "vision_models": []
+  "runtime": "Qwen3 4B Instruct 2507 Q8 / CPU",
+  "runtime_models": [
+    {
+      "model_id": "qwen3_4b_instruct_2507_q8",
+      "backend_id": "cpu",
+      "maximum_context_rows": 8192,
+      "maximum_prompt_rows": 7168
+    }
+  ],
+  "studio_packs": {}
 }
